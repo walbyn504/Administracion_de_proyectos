@@ -117,7 +117,7 @@ Este historial registra las entregas y los cambios importantes del documento. Un
 
 
 - [3. Planificación de Sprints del Proyecto](#3-planificación-de-sprints-del-proyecto)
-  - [Sprint 1 — Análisis de Requerimientos e Incepción](#sprint-1--análisis-de-requerimientos-e-incepción)
+  - [Sprint 1 — Análisis de Requerimientos y Reglas de Negocio](#sprint-1--análisis-de-requerimientos-y-reglas-de-negocio)
   - [Sprint 2 — Autenticación y Módulo de Registro de Solicitudes](#sprint-2--autenticación-y-módulo-de-registro-de-solicitudes)
   - [Sprint 3 — Gestión de Estados, Seguimiento y Búsqueda con Filtros](#sprint-3--gestión-de-estados-seguimiento-y-búsqueda-con-filtros)
   - [Sprint 4 — Módulo de Administración de Usuarios y Panel de Control](#sprint-4--módulo-de-administración-de-usuarios-y-panel-de-control)
@@ -192,7 +192,8 @@ El sistema contará con dos roles principales:
 #### Administrador
 
 - Gestionar usuarios.
-- Consultar el estado general de los trámites.
+- Consultar el estado general de los trámites mediante un panel de control con indicadores.
+- Generar reportes de los trámites y exportarlos a PDF o Excel.
 - Registrar solicitudes.
 - Gestionar los trámites registrados.
 - Actualizar los estados.
@@ -224,7 +225,7 @@ Con la implementación del sistema se espera:
 - Mantener un registro de las observaciones y actualizaciones realizadas.
 - Facilitar la consulta y búsqueda de solicitudes mediante filtros.
 - Reducir el riesgo de que una solicitud quede sin seguimiento.
-- Proporcionar al administrador información general sobre el estado de los trámites.
+- Proporcionar al administrador información general sobre el estado de los trámites, mediante un panel de control y reportes exportables.
 
 ### Objetivos
 
@@ -242,6 +243,8 @@ Desarrollar un sistema web para la gestión y seguimiento de solicitudes de clie
 
 4. Implementar mecanismos de búsqueda y filtrado que faciliten la localización de solicitudes según diferentes criterios.
 
+5. Ofrecer al administrador un panel de control con indicadores y reportes exportables a PDF y Excel para supervisar el estado general de los trámites.
+
 ### Alcance y límites generales
 
 Con base en la descripción y roles definidos en el [proyecto propuesto](#proyecto-propuesto), el alcance del proyecto comprende:
@@ -255,6 +258,7 @@ Con base en la descripción y roles definidos en el [proyecto propuesto](#proyec
 * **Gestión de accesos y roles:**
   * **Colaborador:** Funciones operativas de registro, gestión de trámites, actualización de estados, observaciones y consultas con filtros.
   * **Administrador:** Acceso total a todas las funciones del sistema, consulta del estado general de las solicitudes y módulo para la gestión de usuarios.
+* **Panel de control y reportes (exclusivo del Administrador):** Panel con indicadores y gráficos del estado general de los trámites, y generación de reportes con filtros exportables a PDF y Excel.
 
 #### Exclusiones (Fuera del Alcance)
 
@@ -649,7 +653,7 @@ A continuación se detalla cada una de las Historias de Usuario que componen el 
    * **Estimación:** 8 puntos de historia *(Porque tiene una complejidad alta al incluir autenticación, seguridad de contraseñas, gestión de sesiones y control de acceso según los roles).*
 
 5. **Notas Adicionales o Anexos**
-   * **Notas Técnicas:** Utilizar hashing seguro de contraseñas mediante bcrypt y control de sesiones mediante tokens seguros.
+   * **Notas Técnicas:** Utilizar hashing seguro de contraseñas mediante bcrypt y control de sesiones mediante tokens seguros. Mientras el módulo de gestión de usuarios (HU-06) no esté disponible en el Sprint 4, las cuentas iniciales (al menos un Administrador y un Colaborador) se crean con datos semilla (*seed*) en la base de datos, con su contraseña almacenada mediante bcrypt, para poder probar el inicio de sesión y los permisos por rol desde el Sprint 2.
 
 ---
 
@@ -774,7 +778,7 @@ A continuación se detalla cada una de las Historias de Usuario que componen el 
    * **Estimación:** 5 puntos de historia
 
 5. **Notas Adicionales o Anexos**
-   * **Notas Técnicas:** Restringir el acceso al módulo exclusivamente al rol Administrador. A nivel de base de datos, aplicar borrado lógico (*soft delete*) para conservar el historial de los usuarios desactivados y configurar la columna de correo electrónico con restricción única (*UNIQUE constraint*). Asimismo, integrar un servicio transaccional (SMTP/Mailer) para gestionar el envío automático de accesos.
+   * **Notas Técnicas:** Restringir el acceso al módulo exclusivamente al rol Administrador. A nivel de base de datos, aplicar borrado lógico (*soft delete*) para conservar el historial de los usuarios desactivados y configurar la columna de correo electrónico con restricción única (*UNIQUE constraint*). Asimismo, integrar un servicio transaccional (SMTP/Mailer) para gestionar el envío automático de accesos. Las cuentas iniciales creadas con datos semilla en el Sprint 2 (HU-01) pasan a administrarse desde este módulo.
 
 ---
 
@@ -860,7 +864,7 @@ A continuación se detalla la distribución del trabajo a lo largo de los Sprint
 
 ---
 
-#### Sprint 1 — Análisis de Requerimientos e Incepción
+#### Sprint 1 — Análisis de Requerimientos y Reglas de Negocio
 
  [Ver detalle](#2-primer-sprint)
 * **Estado:** Finalizado y completado.
@@ -904,7 +908,7 @@ A continuación se detalla la distribución del trabajo a lo largo de los Sprint
     <tr>
       <td style="border: 1px solid #8b949e; padding: 10px; vertical-align: top; overflow-wrap: anywhere;"><strong>TSK-02.2</strong></td>
       <td style="border: 1px solid #8b949e; padding: 10px; vertical-align: top; overflow-wrap: anywhere;"><strong>HU-01</strong> (8 SP)</td>
-      <td style="border: 1px solid #8b949e; padding: 10px; vertical-align: top; overflow-wrap: anywhere;">Implementar endpoint de autenticaci&#243;n y hashing bcrypt (Backend)</td>
+      <td style="border: 1px solid #8b949e; padding: 10px; vertical-align: top; overflow-wrap: anywhere;">Implementar endpoint de autenticaci&#243;n y hashing bcrypt (Backend), y crear las cuentas iniciales con datos semilla</td>
       <td style="border: 1px solid #8b949e; padding: 10px; vertical-align: top; overflow-wrap: anywhere;"><strong>3 SP</strong></td>
       <td style="border: 1px solid #8b949e; padding: 10px; vertical-align: top; overflow-wrap: anywhere;">Juli&#225;n P&#233;rez</td>
     </tr>
