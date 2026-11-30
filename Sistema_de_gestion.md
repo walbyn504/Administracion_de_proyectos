@@ -38,6 +38,7 @@ Este historial registra las entregas y los cambios importantes del documento. Un
 | 0.22 | 9 | 25/11/2026 | Walbyn González | Definición del equipo Scrum de cinco integrantes, con dos en el Sprint 1 y cinco en los sprints 2 a 5. Presupuesto de ₡1.936.000 con contingencia y selección de los nueve riesgos de prioridad alta. |
 | 0.23 | 10 | 25/11/2026 | Walbyn González | Incorporación del registro de cambios con dos solicitudes simuladas a partir del R-13 y propuesta de nueve acuerdos de trabajo verificables. |
 | 0.24 | 10 | 26/11/2026 | Walbyn González | Restauración de los 17 riesgos en la matriz, su imagen y el plan de mitigación (el Product Backlog conserva solo los nueve de prioridad alta). Responsables de las tareas de los sprints 2 a 5 y dueños de las mitigaciones según la función de cada integrante del equipo. |
+| 0.25 | 10 | 30/11/2026 | Walbyn González | Revisión general de coherencia: ajuste de roles en la Daily, la DoD y el WIP (3 en proceso); incorporación del panel de control y los reportes al alcance y los objetivos; datos semilla para las cuentas iniciales (HU-01); unificación del nombre del Sprint 1; vinculación de RSK-13 con CR-01 y ajuste de CR-02; y separación de decisiones de alcance entre la Product Owner (sprints) y la Gerencia (proyecto). |
 
 
 
@@ -619,7 +620,7 @@ El *Product Backlog* reúne todas las funcionalidades estimadas en Puntos de His
 | **RSK-07** | Coordinación de cambios en la base de datos | Alta | Por estimar | Sin asignar | Pendiente |
 | **RSK-09** | Guardado conjunto del estado y su historial | Alta | Por estimar | Sin asignar | Pendiente |
 | **RSK-11** | Control de límites y reintentos de correo | Alta | Por estimar | Sin asignar | Pendiente |
-| **RSK-13** | Prevención de solicitudes duplicadas por reintento | Alta | Por estimar | Sin asignar | Pendiente |
+| **RSK-13** | Prevención de solicitudes duplicadas por reintento. Detalle en [PBI-CR-01](#ítem-de-product-backlog-para-cr-01) | Alta | Por estimar | Sprint 5 (simulado, vía CR-01) | Pendiente |
 | **RSK-15** | Control de ediciones simultáneas | Alta | Por estimar | Sin asignar | Pendiente |
 | **RSK-16** | Revocación de sesiones de cuentas desactivadas | Alta | Por estimar | Sin asignar | Pendiente |
 | **RSK-17** | Evaluación de la biblioteca de exportación | Alta | Por estimar | Sin asignar | Pendiente |
@@ -1103,6 +1104,7 @@ A continuación se detalla la distribución del trabajo a lo largo de los Sprint
 * **Estado:** Planificado.
 * **Duración:** 2 semanas (25/11/2026 – 09/12/2026) | (8 SP)
 * **Meta del Sprint:** Integrar el historial de observaciones cronológicas, la generación de reportes gerenciales y realizar el cierre del proyecto.
+* **Nota:** Si se confirma la solicitud de cambio CR-01 (mitigación RSK-13), se incorporará a este sprint tras estimarla; los puntos pendientes y el burndown se ajustarán en ese momento.
 
 **Sprint Backlog (Desglose de Tareas Técnicas):**
 
@@ -1349,7 +1351,7 @@ El proyecto requiere **440 horas** (40 de análisis y 400 de desarrollo). A ₡4
 
 Un sprint adicional de dos semanas con las cinco personas costaría ₡400.000 en mano de obra.
 
-**Presupuesto fijo y alcance flexible:** Proponemos ₡1.936.000 como límite inicial para el análisis y desarrollo bajo los supuestos anteriores. Si el trabajo pendiente supera ese monto, acordaremos con el Product Owner qué historias de menor prioridad, como HU-07 y HU-09, se posponen para entregar primero las funcionalidades terminadas de mayor valor. Mantendremos los criterios de aceptación y la Definición de Terminado. Si se requieren servicios pagados, revisaremos su impacto antes de contratarlos y acordaremos si se ajusta el alcance o se aprueba un aumento del presupuesto.
+**Presupuesto fijo y alcance flexible:** Proponemos ₡1.936.000 como límite inicial para el análisis y desarrollo bajo los supuestos anteriores. Si el trabajo pendiente supera ese monto, el Product Owner propondrá qué historias de menor prioridad, como HU-07 y HU-09, se posponen, y la Gerencia decidirá sobre ese cambio al alcance del proyecto para entregar primero las funcionalidades terminadas de mayor valor. Mantendremos los criterios de aceptación y la Definición de Terminado. Si se requieren servicios pagados, revisaremos su impacto antes de contratarlos y acordaremos si se ajusta el alcance o se aprueba un aumento del presupuesto.
 
 ---
 
@@ -1399,7 +1401,7 @@ Los clientes y las compañías aseguradoras no reciben comunicación directa del
 | Tipo de decisión | Dónde se toma | Quién decide |
 | --- | --- | --- |
 | Prioridad del backlog y alcance del sprint | Sprint Planning | Product Owner |
-| Cambios al alcance general del proyecto | Sprint Review | Gerencia |
+| Cambios al alcance de todo el proyecto (el definido en el acta de inicio) | Sprint Review | Gerencia |
 | Decisiones técnicas del desarrollo | Daily Scrum o reunión técnica del equipo | Equipo desarrollador |
 | Infraestructura, hosting y seguridad | Mesa de trabajo técnica | Equipo desarrollador y Encargado de TI |
 | Aceptación de un incremento | Sprint Review | Product Owner y Gerencia |
@@ -1421,7 +1423,7 @@ Todo acuerdo tomado por WhatsApp o en una reunión se registra por escrito, medi
 
 1. Las personas involucradas conversan directamente para buscar un acuerdo dentro de las siguientes 24 horas.
 2. Si no se llega a un acuerdo, el Scrum Master media la conversación.
-3. Si el conflicto es de alcance o prioridad, la decisión final la toma el Product Owner. Si es técnico, se elige la opción de menor riesgo y se documenta la decisión.
+3. Si el conflicto es de alcance de un sprint o de prioridad, la decisión final la toma el Product Owner; si afecta el alcance de todo el proyecto, la toma la Gerencia. Si es técnico, se elige la opción de menor riesgo y se documenta la decisión.
 4. El conflicto y su resolución se revisan en la Sprint Retrospective para evitar que se repita.
 
 
@@ -1507,7 +1509,7 @@ La imagen ubica los riesgos del registro según su probabilidad e impacto. Verde
 
 ## Plan de mitigación
 
-Se atienden primero los riesgos de prioridad alta. Las mitigaciones de los nueve riesgos de prioridad alta se registran por su nombre e ID RSK como filas del [Product Backlog Inicial](#1-product-backlog-inicial); las de prioridad media y baja permanecen solo en esta tabla, donde se presenta el detalle de cada respuesta. Ninguna está asignada a los sprints. Si el riesgo ocurre y requiere atención, la acción correspondiente se incorporará al Sprint Backlog. Las fechas de revisión son previstas y las acciones quedan pendientes de ejecución.
+Se atienden primero los riesgos de prioridad alta. Las mitigaciones de los nueve riesgos de prioridad alta se registran por su nombre e ID RSK como filas del [Product Backlog Inicial](#1-product-backlog-inicial); las de prioridad media y baja permanecen solo en esta tabla, donde se presenta el detalle de cada respuesta. Ninguna está asignada a los sprints, salvo RSK-13, que se activó en el caso simulado del [Registro de Solicitudes de Cambio](#registro-de-solicitudes-de-cambio) (CR-01). Si otro riesgo ocurre y requiere atención, la acción correspondiente se incorporará al Sprint Backlog. Las fechas de revisión son previstas y las acciones quedan pendientes de ejecución.
 
 | Riesgo | Respuesta | Dueño | Fecha de revisión | Disparador |
 | --- | --- | --- | --- | --- |
@@ -1547,8 +1549,8 @@ El acta de cierre del Sprint 1, con la Sprint Review y la Sprint Retrospective, 
 **Flujo: solicitante → evaluación → decisión → registro.**
 
 1. **Solicitud.** Un cliente, un interesado o un integrante del equipo presenta el cambio a la Product Owner, con el motivo y un ejemplo del problema.
-2. **Evaluación.** El equipo de desarrollo revisan el impacto en alcance, tiempo, costo, calidad y riesgo. Si el cambio cabe en un sprint en curso, la Product Owner y el equipo de desarrollo comprueban que se puede asumir sin comprometer su objetivo.
-3. **Decisión.** La Product Owner aprueba, difiere o rechaza la solicitud y documenta el motivo. La Gerencia autoriza los gastos adicionales cuando corresponda.
+2. **Evaluación.** El equipo de desarrollo revisa el impacto en alcance, tiempo, costo, calidad y riesgo. Si el cambio cabe en un sprint en curso, la Product Owner y el equipo de desarrollo comprueban que se puede asumir sin comprometer su objetivo.
+3. **Decisión.** La Product Owner decide el alcance de los sprints: aprueba, difiere o rechaza los cambios que se resuelven dentro del Product Backlog y de los sprints, y documenta el motivo. La Gerencia decide el alcance de todo el proyecto, tal como está definido en el acta de inicio, y autoriza los cambios de presupuesto o de fechas. Si la solicitud modifica el alcance del proyecto, la Product Owner la presenta a la Gerencia en la Sprint Review.
 4. **Registro.** El Scrum Master registra la decisión, el responsable y el sprint previsto. La Product Owner incorpora los cambios aprobados al Product Backlog, los vincula con su ID de cambio y comunica el resultado en la Sprint Review.
 
 <table style="width: 100%; border-collapse: collapse; table-layout: fixed;">
@@ -1577,9 +1579,9 @@ El acta de cierre del Sprint 1, con la Sprint Review y la Sprint Retrospective, 
       <td style="border: 1px solid #8b949e; padding: 8px; vertical-align: top; overflow-wrap: anywhere;"><strong>CR-02</strong></td>
       <td style="border: 1px solid #8b949e; padding: 8px; vertical-align: top; overflow-wrap: anywhere;">25/11/2026</td>
       <td style="border: 1px solid #8b949e; padding: 8px; vertical-align: top; overflow-wrap: anywhere;">Administración de la corredora</td>
-      <td style="border: 1px solid #8b949e; padding: 8px; vertical-align: top; overflow-wrap: anywhere;"><strong>Mostrar «Guardando…»</strong><br>Desactivar Enviar durante el proceso y permitir reintentar el mismo envío si vence la espera.</td>
-      <td style="border: 1px solid #8b949e; padding: 8px; vertical-align: top; overflow-wrap: anywhere;"><strong>Alcance</strong> · Formulario de HU-02.<br><strong>Tiempo</strong> · Por estimar, con pruebas de espera y reintento.<br><strong>Costo</strong> · Por estimar.<br><strong>Riesgo</strong> · Reduce reenvíos por doble clic.</td>
-      <td style="border: 1px solid #8b949e; padding: 8px; vertical-align: top; overflow-wrap: anywhere;"><strong>Diferida en la simulación</strong><br>Sprint por definir<br>Se reevaluará si las pruebas muestran reintentos accidentales durante la espera.</td>
+      <td style="border: 1px solid #8b949e; padding: 8px; vertical-align: top; overflow-wrap: anywhere;"><strong>Mostrar «Guardando…»</strong><br>Mostrar el mensaje «Guardando…» durante el proceso y un aviso claro si vence la espera.</td>
+      <td style="border: 1px solid #8b949e; padding: 8px; vertical-align: top; overflow-wrap: anywhere;"><strong>Alcance</strong> · Formulario de HU-02.<br><strong>Tiempo</strong> · Por estimar, con pruebas de espera.<br><strong>Costo</strong> · Por estimar.<br><strong>Riesgo</strong> · Mejora el aviso al usuario durante la espera.</td>
+      <td style="border: 1px solid #8b949e; padding: 8px; vertical-align: top; overflow-wrap: anywhere;"><strong>Diferida en la simulación</strong><br>Sprint por definir<br>Es una mejora del aviso al usuario y no afecta la integridad de los datos. Se reevaluará si las pruebas muestran que la espera confunde a los usuarios.</td>
       <td style="border: 1px solid #8b949e; padding: 8px; vertical-align: top; overflow-wrap: anywhere;">V&#237;ctor D&#237;az (Frontend)</td>
     </tr>
   </tbody>
@@ -1587,7 +1589,7 @@ El acta de cierre del Sprint 1, con la Sprint Review y la Sprint Retrospective, 
 
 #### Ítem de Product Backlog para CR-01
 
-**PBI-CR-01 · Confirmar un envío repetido sin duplicar el trámite.** Este ítem especifica el cambio aprobado en el escenario simulado. Está vinculado a **HU-02** y a **RSK-13**. Su estimación se confirma en el refinamiento y su incorporación al Sprint 5 depende de la capacidad disponible.
+**PBI-CR-01 · Confirmar un envío repetido sin duplicar el trámite.** Este ítem especifica el cambio aprobado en el escenario simulado. Está vinculado a **HU-02** y desarrolla la mitigación **RSK-13**: al aprobarse CR-01, la fila de RSK-13 del Product Backlog pasa al Sprint 5. Su estimación se confirma en el refinamiento; hasta entonces el Sprint 5 mantiene sus 8 SP. Si se confirma, se incorporará al sprint tras estimarlo y los puntos pendientes y el burndown se ajustarán en ese momento.
 
 - **Criterio de aceptación 1.** Si el servidor guarda un trámite y se pierde la confirmación, al reenviar el mismo intento el sistema devuelve el número del trámite guardado y existe un solo registro.
 - **Criterio de aceptación 2.** Si el usuario inicia una solicitud distinta, el sistema la procesa como un nuevo trámite.
@@ -1603,7 +1605,7 @@ El acta de cierre del Sprint 1, con la Sprint Review y la Sprint Retrospective, 
 | WA-04 | Actualizamos el estado de una tarea en el tablero el día en que cambia. | El historial de la tarjeta refleja el cambio ese día. |
 | WA-05 | Damos una primera revisión a cada pull request dentro de un día hábil desde que se solicita. | Las marcas de tiempo muestran cuándo se pidió y cuándo se dio la revisión. |
 | WA-06 | Movemos una tarjeta a «Hecho» cuando cumple los criterios de aceptación y la Definición de Terminado. | La tarjeta incluye evidencia de las pruebas y de la revisión. |
-| WA-07 | Registramos quién tomó cada decisión y por qué. La Product Owner decide la prioridad del producto y el equipo de desarrollo acuerdan la implementación. | El registro de la decisión incluye el responsable, el motivo y la fecha. |
+| WA-07 | Registramos quién tomó cada decisión y por qué. La Product Owner decide la prioridad del producto y el equipo de desarrollo acuerda la implementación. | El registro de la decisión incluye el responsable, el motivo y la fecha. |
 | WA-08 | Si el desacuerdo sigue abierto al siguiente Daily, el Scrum Master lo lleva al equipo y a la Product Owner. Si afecta fechas o presupuesto, lo escalan a Gerencia. | El registro indica cuándo se escaló, a quién y qué se acordó hacer. |
 | WA-09 | Presentamos los cambios que afectan el alcance, el tiempo o el costo por medio del Registro de Solicitudes de Cambio antes de incorporarlos al sprint. | La tarea vinculada tiene un ID de solicitud y una decisión registrada. |
 
