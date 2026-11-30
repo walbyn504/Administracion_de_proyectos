@@ -528,7 +528,7 @@ Para considerar este Sprint de análisis como Terminado, se debió cumplir con:
 * **Fecha:** 14/10/2026.
 * **Duración:** 1 hora.
 * **Asistentes:**
-  * **Equipo:** Seidy Alanis (Product Owner / Developer) y Walbyn González (Scrum Master / Developer).
+  * **Equipo:** Seidy Alanis (Product Owner) y Walbyn González (Scrum Master), quienes realizaron las tareas de análisis del sprint.
   * **Interesados:** representantes de la Gerencia de la corredora y de los Administradores, quienes revisaron el incremento analítico y dieron su retroalimentación.
 * **Sprint Goal:** Analizar la problemática de atención de solicitudes en la corredora de seguros y definir la estructura inicial del sistema para preparar la lista de requerimientos que conformará el Product Backlog.
 * **¿Se cumplió?** Sí. Se completaron las cuatro tareas de análisis (11 SP) y se elaboró el Product Backlog inicial.
@@ -573,7 +573,7 @@ Para considerar este Sprint de análisis como Terminado, se debió cumplir con:
 | | Observación | Evidencia |
 | --- | --- | --- |
 | **Continue** | La comunicación constante y fluida entre Seidy y Walbyn facilitó tomar decisiones rápidas sobre los permisos y las reglas del negocio. | La matriz de permisos y la regla de asignación automática (TASK-03) se aprobaron en la Sprint Review sin cambios. |
-| **Continue** | La combinación de roles de Scrum con las responsabilidades de desarrollo full-stack se adaptó bien a un equipo de dos personas. | Las cuatro tareas se repartieron entre ambos integrantes (TASK-01 y TASK-02 para Seidy; TASK-03 y TASK-04 para Walbyn) y se completaron los 11 SP. |
+| **Continue** | Repartir las tareas de análisis según el rol de cada integrante: la Product Owner analizó el problema y los datos de la solicitud, y el Scrum Master definió los permisos y el flujo de estados. | Las cuatro tareas se repartieron entre ambos integrantes (TASK-01 y TASK-02 para Seidy; TASK-03 y TASK-04 para Walbyn) y se completaron los 11 SP. |
 | **Start** | Definir con más detalle las validaciones de entrada, los formatos exactos y la obligatoriedad de los campos antes de programar las interfaces. | El riesgo «ambigüedad en la obligatoriedad y formatos de entrada» se identificó en el plan del sprint y seguía abierto al cierre. |
 | **Stop** | Dejar definiciones como preliminares sin una fecha para confirmarlas. | El flujo de estados (TASK-04) quedó validado solo de forma preliminar. |
 
@@ -1175,7 +1175,7 @@ Para garantizar la visibilidad del avance diario y el control de impedimentos du
    * **Hecho (*Done*):** Funcionalidades completamente integradas que cumplen con la Definición de Terminado (DoD).
 
 2. **Reuniones de Sincronización Diaria (*Daily Scrum*):**
-   * Sesiones breves de 10 a 15 minutos entre los cinco integrantes del equipo (Developers, Product Owner y Scrum Master) para revisar el avance y detectar bloqueos técnicos. En el Sprint 1, solo entre Seidy y Walbyn.
+   * Sesiones breves de 10 a 15 minutos entre los Developers (Víctor, Julián y Michelle), con el Scrum Master como facilitador, para revisar el avance y detectar bloqueos técnicos. En el Sprint 1, solo entre Seidy y Walbyn.
 
 3. **Métricas de Rendimiento (*Burn-down Chart* / Control de Puntos):**
    * Seguimiento al consumo de Puntos de Historia (SP) a lo largo del Sprint de dos semanas para asegurar que la meta se complete dentro del plazo acordado.
@@ -1430,7 +1430,7 @@ Una tarea o historia de usuario se considera terminada cuando:
 
 1. El código está completo y funciona sin errores.
 2. Cumple todos los criterios de aceptación de su historia de usuario.
-3. Fue probada por el integrante que no la desarrolló.
+3. Fue probada por un integrante distinto de quien la desarrolló, preferentemente quien tiene la función de QA (Michelle Álvarez).
 4. Está integrada en la rama principal sin afectar las funcionalidades existentes.
 5. La documentación técnica relacionada está actualizada.
 
@@ -1440,7 +1440,7 @@ Una tarea o historia de usuario se considera terminada cuando:
 | --- | --- | --- |
 | **Por hacer** | Tareas del Sprint Backlog seleccionadas en el Sprint Planning que aún no se han iniciado. | Todavía no cumplen ningún punto de la DoD. |
 | **En proceso** | Tareas que un integrante está desarrollando. | Se trabaja en el punto 1: código completo y funcionando. |
-| **En pruebas / revisión** | Tareas con el código terminado que el otro integrante prueba contra los criterios de aceptación. | Se verifican los puntos 2 y 3: criterios de aceptación y prueba por el otro integrante. |
+| **En pruebas / revisión** | Tareas con el código terminado que un integrante distinto de quien las desarrolló prueba contra los criterios de aceptación. | Se verifican los puntos 2 y 3: criterios de aceptación y prueba por otro integrante. |
 | **Hecho** | Tareas integradas y documentadas. | Cumplen los puntos 1 a 5 de la DoD. |
 
 ### Límite WIP por columna
@@ -1448,7 +1448,7 @@ Una tarea o historia de usuario se considera terminada cuando:
 | Columna | Límite WIP | Justificación |
 | --- | :---: | --- |
 | **Por hacer** | Sin límite | Contiene las tareas comprometidas para el sprint; su cantidad ya está limitada por los puntos planificados en el Sprint Planning. |
-| **En proceso** | 2 | Limita la cantidad de tareas activas para facilitar su finalización. |
+| **En proceso** | 3 | Equivale a una tarea activa por cada uno de los tres Developers; limita el trabajo simultáneo para facilitar su finalización. |
 | **En pruebas / revisión** | 2 | Evita que se acumulen tareas sin probar. Si la columna está llena, el equipo prueba lo pendiente antes de iniciar una tarea nueva. |
 | **Hecho** | Sin límite | Es la columna final; acumula el trabajo terminado del sprint. |
 
@@ -1456,7 +1456,7 @@ Una tarea o historia de usuario se considera terminada cuando:
 
 Una tarjeta solo pasa de **En pruebas / revisión** a **Hecho** cuando:
 
-1. El integrante que no desarrolló la tarea la probó y confirmó que cumple los criterios de aceptación.
+1. Un integrante distinto de quien desarrolló la tarea, preferentemente quien tiene la función de QA, la probó y confirmó que cumple los criterios de aceptación.
 2. Se cumplen todos los puntos de la Definición de Terminado.
 3. Se deja un comentario en la tarjeta con el resultado de la prueba.
 
