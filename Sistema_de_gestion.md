@@ -39,6 +39,7 @@ Este historial registra las entregas y los cambios importantes del documento. Un
 | 0.23 | 10 | 25/11/2026 | Walbyn González | Incorporación del registro de cambios con dos solicitudes simuladas a partir del R-13 y propuesta de nueve acuerdos de trabajo verificables. |
 | 0.24 | 10 | 26/11/2026 | Walbyn González | Restauración de los 17 riesgos en la matriz, su imagen y el plan de mitigación (el Product Backlog conserva solo los nueve de prioridad alta). Responsables de las tareas de los sprints 2 a 5 y dueños de las mitigaciones según la función de cada integrante del equipo. |
 | 0.25 | 10 | 30/11/2026 | Walbyn González | Revisión general de coherencia: ajuste de roles en la Daily, la DoD y el WIP (3 en proceso); incorporación del panel de control y los reportes al alcance y los objetivos; datos semilla para las cuentas iniciales (HU-01); unificación del nombre del Sprint 1; vinculación de RSK-13 con CR-01 y ajuste de CR-02; y separación de decisiones de alcance entre la Product Owner (sprints) y la Gerencia (proyecto). |
+| 0.26 | 10 | 01/12/2026 | Walbyn González | Tras incorporarse nuevos integrantes al equipo de desarrollo y de QA, se encontraron inconsistencias y se realizaron los cambios: se agregan las tareas de QA TSK-04.5 y TSK-05.5 (Michelle Álvarez) a los sprints 4 y 5, y se actualizan los puntos de HU-06 a HU-09 (44 SP en total), los sprints 4 y 5 (12 y 10 SP), las estimaciones, el burndown, el cronograma de entregas y el Product Backlog.|
 
 
 
@@ -561,8 +562,8 @@ Para considerar este Sprint de análisis como Terminado, se debió cumplir con:
 * Se acuerda detallar los criterios de aceptación de cada historia con validaciones de datos, formatos y obligatoriedad de campos.
 
 **Estado del release frente al Cronograma de Entregas:**
-* **Puntos pendientes planificados al cierre del Sprint 1:** 40 SP.
-* **Puntos pendientes reales:** 40 SP (51 iniciales − 11 de análisis completados).
+* **Puntos pendientes planificados al cierre del Sprint 1:** 44 SP.
+* **Puntos pendientes reales:** 44 SP (55 iniciales − 11 de análisis completados).
 * El avance coincide con el [burndown planificado](#cronograma-de-entregas). El hito del 14/10/2026 (revisión del acta, el alcance, las reglas de negocio y el backlog inicial) se cumplió en la fecha prevista.
 
 #### Sprint Retrospective — Sprint 1
@@ -611,10 +612,10 @@ El *Product Backlog* reúne todas las funcionalidades estimadas en Puntos de His
 | **HU-03** | Edición de solicitudes registradas | Alta | 3 SP | Sprint 3 | Pendiente |
 | **HU-04** | Actualización de estados y seguimiento de solicitudes | Alta | 3 SP | Sprint 3 | Pendiente |
 | **HU-05** | Búsqueda y filtros de solicitudes de clientes | Media | 3 SP | Sprint 3 | Pendiente |
-| **HU-06** | Gestión y administración de usuarios del sistema | Alta | 5 SP | Sprint 4 | Pendiente |
-| **HU-07** | Panel de control y visualización de métricas de solicitudes | Baja | 5 SP | Sprint 4 | Pendiente |
-| **HU-08** | Registro de historial y observaciones cronológicas de la solicitud | Media | 3 SP | Sprint 5 | Pendiente |
-| **HU-09** | Generación y exportación de reportes de trámites de atención | Baja | 5 SP | Sprint 5 | Pendiente |
+| **HU-06** | Gestión y administración de usuarios del sistema | Alta | 6 SP | Sprint 4 | Pendiente |
+| **HU-07** | Panel de control y visualización de métricas de solicitudes | Baja | 6 SP | Sprint 4 | Pendiente |
+| **HU-08** | Registro de historial y observaciones cronológicas de la solicitud | Media | 4 SP | Sprint 5 | Pendiente |
+| **HU-09** | Generación y exportación de reportes de trámites de atención | Baja | 6 SP | Sprint 5 | Pendiente |
 | **RSK-01** | Actualización de permisos de sesiones abiertas | Alta | Por estimar | Sin asignar | Pendiente |
 | **RSK-04** | Revisión de cambios en campos y reglas | Alta | Por estimar | Sin asignar | Pendiente |
 | **RSK-07** | Coordinación de cambios en la base de datos | Alta | Por estimar | Sin asignar | Pendiente |
@@ -1036,7 +1037,7 @@ A continuación se detalla la distribución del trabajo a lo largo de los Sprint
 
 #### Sprint 4 — Módulo de Administración de Usuarios y Panel de Control
 * **Estado:** Planificado.
-* **Duración:** 2 semanas (11/11/2026 – 25/11/2026) | (10 SP)
+* **Duración:** 2 semanas (11/11/2026 – 25/11/2026) | (12 SP)
 * **Meta del Sprint:** Implementar las funcionalidades exclusivas del Administrador para la gestión del personal y la visualización del panel general de métricas.
 
 **Sprint Backlog (Desglose de Tareas Técnicas):**
@@ -1061,37 +1062,44 @@ A continuación se detalla la distribución del trabajo a lo largo de los Sprint
   <tbody>
     <tr>
       <td style="border: 1px solid #8b949e; padding: 10px; vertical-align: top; overflow-wrap: anywhere;"><strong>TSK-04.1</strong></td>
-      <td style="border: 1px solid #8b949e; padding: 10px; vertical-align: top; overflow-wrap: anywhere;"><strong>HU-06</strong> (5 SP)</td>
+      <td style="border: 1px solid #8b949e; padding: 10px; vertical-align: top; overflow-wrap: anywhere;"><strong>HU-06</strong> (6 SP)</td>
       <td style="border: 1px solid #8b949e; padding: 10px; vertical-align: top; overflow-wrap: anywhere;">Dise&#241;ar pantallas CRUD de gesti&#243;n de usuarios (Crear/Editar/Desactivar)</td>
       <td style="border: 1px solid #8b949e; padding: 10px; vertical-align: top; overflow-wrap: anywhere;"><strong>2 SP</strong></td>
       <td style="border: 1px solid #8b949e; padding: 10px; vertical-align: top; overflow-wrap: anywhere;">V&#237;ctor D&#237;az</td>
     </tr>
     <tr>
       <td style="border: 1px solid #8b949e; padding: 10px; vertical-align: top; overflow-wrap: anywhere;"><strong>TSK-04.2</strong></td>
-      <td style="border: 1px solid #8b949e; padding: 10px; vertical-align: top; overflow-wrap: anywhere;"><strong>HU-06</strong> (5 SP)</td>
+      <td style="border: 1px solid #8b949e; padding: 10px; vertical-align: top; overflow-wrap: anywhere;"><strong>HU-06</strong> (6 SP)</td>
       <td style="border: 1px solid #8b949e; padding: 10px; vertical-align: top; overflow-wrap: anywhere;">Implementar l&#243;gica de borrado l&#243;gico (<em>soft delete</em>) y env&#237;o de credenciales SMTP</td>
       <td style="border: 1px solid #8b949e; padding: 10px; vertical-align: top; overflow-wrap: anywhere;"><strong>3 SP</strong></td>
       <td style="border: 1px solid #8b949e; padding: 10px; vertical-align: top; overflow-wrap: anywhere;">Juli&#225;n P&#233;rez</td>
     </tr>
     <tr>
       <td style="border: 1px solid #8b949e; padding: 10px; vertical-align: top; overflow-wrap: anywhere;"><strong>TSK-04.3</strong></td>
-      <td style="border: 1px solid #8b949e; padding: 10px; vertical-align: top; overflow-wrap: anywhere;"><strong>HU-07</strong> (5 SP)</td>
+      <td style="border: 1px solid #8b949e; padding: 10px; vertical-align: top; overflow-wrap: anywhere;"><strong>HU-07</strong> (6 SP)</td>
       <td style="border: 1px solid #8b949e; padding: 10px; vertical-align: top; overflow-wrap: anywhere;">Dise&#241;ar componentes visuales y gr&#225;ficos interactivos del panel de control</td>
       <td style="border: 1px solid #8b949e; padding: 10px; vertical-align: top; overflow-wrap: anywhere;"><strong>2 SP</strong></td>
       <td style="border: 1px solid #8b949e; padding: 10px; vertical-align: top; overflow-wrap: anywhere;">V&#237;ctor D&#237;az</td>
     </tr>
     <tr>
       <td style="border: 1px solid #8b949e; padding: 10px; vertical-align: top; overflow-wrap: anywhere;"><strong>TSK-04.4</strong></td>
-      <td style="border: 1px solid #8b949e; padding: 10px; vertical-align: top; overflow-wrap: anywhere;"><strong>HU-07</strong> (5 SP)</td>
+      <td style="border: 1px solid #8b949e; padding: 10px; vertical-align: top; overflow-wrap: anywhere;"><strong>HU-07</strong> (6 SP)</td>
       <td style="border: 1px solid #8b949e; padding: 10px; vertical-align: top; overflow-wrap: anywhere;">Programar consultas agregadas en base de datos para contadores del Dashboard</td>
       <td style="border: 1px solid #8b949e; padding: 10px; vertical-align: top; overflow-wrap: anywhere;"><strong>3 SP</strong></td>
       <td style="border: 1px solid #8b949e; padding: 10px; vertical-align: top; overflow-wrap: anywhere;">Juli&#225;n P&#233;rez</td>
     </tr>
     <tr>
+      <td style="border: 1px solid #8b949e; padding: 10px; vertical-align: top; overflow-wrap: anywhere;"><strong>TSK-04.5</strong></td>
+      <td style="border: 1px solid #8b949e; padding: 10px; vertical-align: top; overflow-wrap: anywhere;"><strong>HU-06</strong> y <strong>HU-07</strong></td>
+      <td style="border: 1px solid #8b949e; padding: 10px; vertical-align: top; overflow-wrap: anywhere;">Probar altas, ediciones y desactivaci&#243;n de usuarios, permisos por rol, correo de acceso, indicadores del panel y acceso exclusivo del administrador</td>
+      <td style="border: 1px solid #8b949e; padding: 10px; vertical-align: top; overflow-wrap: anywhere;"><strong>2 SP</strong></td>
+      <td style="border: 1px solid #8b949e; padding: 10px; vertical-align: top; overflow-wrap: anywhere;">Michelle &#193;lvarez</td>
+    </tr>
+    <tr>
       <td style="border: 1px solid #8b949e; padding: 10px; vertical-align: top; overflow-wrap: anywhere;"><strong>TOTAL</strong></td>
       <td style="border: 1px solid #8b949e; padding: 10px; vertical-align: top; overflow-wrap: anywhere;"><strong>HU-06 + HU-07</strong></td>
       <td style="border: 1px solid #8b949e; padding: 10px; vertical-align: top; overflow-wrap: anywhere;"><strong>Suma total de Puntos del Sprint 4</strong></td>
-      <td style="border: 1px solid #8b949e; padding: 10px; vertical-align: top; overflow-wrap: anywhere;"><strong>10 SP</strong></td>
+      <td style="border: 1px solid #8b949e; padding: 10px; vertical-align: top; overflow-wrap: anywhere;"><strong>12 SP</strong></td>
       <td style="border: 1px solid #8b949e; padding: 10px; vertical-align: top; overflow-wrap: anywhere;"><strong>Equipo Completo</strong></td>
     </tr>
   </tbody>
@@ -1102,7 +1110,7 @@ A continuación se detalla la distribución del trabajo a lo largo de los Sprint
 
 #### Sprint 5 — Bitácora Avanzada, Reportes y Cierre del Sistema
 * **Estado:** Planificado.
-* **Duración:** 2 semanas (25/11/2026 – 09/12/2026) | (8 SP)
+* **Duración:** 2 semanas (25/11/2026 – 09/12/2026) | (10 SP)
 * **Meta del Sprint:** Integrar el historial de observaciones cronológicas, la generación de reportes gerenciales y realizar el cierre del proyecto.
 * **Nota:** Si se confirma la solicitud de cambio CR-01 (mitigación RSK-13), se incorporará a este sprint tras estimarla; los puntos pendientes y el burndown se ajustarán en ese momento.
 
@@ -1128,37 +1136,44 @@ A continuación se detalla la distribución del trabajo a lo largo de los Sprint
   <tbody>
     <tr>
       <td style="border: 1px solid #8b949e; padding: 10px; vertical-align: top; overflow-wrap: anywhere;"><strong>TSK-05.1</strong></td>
-      <td style="border: 1px solid #8b949e; padding: 10px; vertical-align: top; overflow-wrap: anywhere;"><strong>HU-08</strong> (3 SP)</td>
+      <td style="border: 1px solid #8b949e; padding: 10px; vertical-align: top; overflow-wrap: anywhere;"><strong>HU-08</strong> (4 SP)</td>
       <td style="border: 1px solid #8b949e; padding: 10px; vertical-align: top; overflow-wrap: anywhere;">Desarrollar secci&#243;n de notas y observaciones de solo lectura (<em>append-only</em>)</td>
       <td style="border: 1px solid #8b949e; padding: 10px; vertical-align: top; overflow-wrap: anywhere;"><strong>1 SP</strong></td>
       <td style="border: 1px solid #8b949e; padding: 10px; vertical-align: top; overflow-wrap: anywhere;">V&#237;ctor D&#237;az</td>
     </tr>
     <tr>
       <td style="border: 1px solid #8b949e; padding: 10px; vertical-align: top; overflow-wrap: anywhere;"><strong>TSK-05.2</strong></td>
-      <td style="border: 1px solid #8b949e; padding: 10px; vertical-align: top; overflow-wrap: anywhere;"><strong>HU-08</strong> (3 SP)</td>
+      <td style="border: 1px solid #8b949e; padding: 10px; vertical-align: top; overflow-wrap: anywhere;"><strong>HU-08</strong> (4 SP)</td>
       <td style="border: 1px solid #8b949e; padding: 10px; vertical-align: top; overflow-wrap: anywhere;">Integrar sellos de tiempo autom&#225;ticos y trazabilidad de autor en bit&#225;cora</td>
       <td style="border: 1px solid #8b949e; padding: 10px; vertical-align: top; overflow-wrap: anywhere;"><strong>2 SP</strong></td>
       <td style="border: 1px solid #8b949e; padding: 10px; vertical-align: top; overflow-wrap: anywhere;">Juli&#225;n P&#233;rez</td>
     </tr>
     <tr>
       <td style="border: 1px solid #8b949e; padding: 10px; vertical-align: top; overflow-wrap: anywhere;"><strong>TSK-05.3</strong></td>
-      <td style="border: 1px solid #8b949e; padding: 10px; vertical-align: top; overflow-wrap: anywhere;"><strong>HU-09</strong> (5 SP)</td>
+      <td style="border: 1px solid #8b949e; padding: 10px; vertical-align: top; overflow-wrap: anywhere;"><strong>HU-09</strong> (6 SP)</td>
       <td style="border: 1px solid #8b949e; padding: 10px; vertical-align: top; overflow-wrap: anywhere;">Dise&#241;ar interfaz para par&#225;metros de consulta y vista previa de reportes</td>
       <td style="border: 1px solid #8b949e; padding: 10px; vertical-align: top; overflow-wrap: anywhere;"><strong>2 SP</strong></td>
       <td style="border: 1px solid #8b949e; padding: 10px; vertical-align: top; overflow-wrap: anywhere;">V&#237;ctor D&#237;az</td>
     </tr>
     <tr>
       <td style="border: 1px solid #8b949e; padding: 10px; vertical-align: top; overflow-wrap: anywhere;"><strong>TSK-05.4</strong></td>
-      <td style="border: 1px solid #8b949e; padding: 10px; vertical-align: top; overflow-wrap: anywhere;"><strong>HU-09</strong> (5 SP)</td>
+      <td style="border: 1px solid #8b949e; padding: 10px; vertical-align: top; overflow-wrap: anywhere;"><strong>HU-09</strong> (6 SP)</td>
       <td style="border: 1px solid #8b949e; padding: 10px; vertical-align: top; overflow-wrap: anywhere;">Programar motor backend de exportaci&#243;n a formatos est&#225;ndar (PDF/Excel)</td>
       <td style="border: 1px solid #8b949e; padding: 10px; vertical-align: top; overflow-wrap: anywhere;"><strong>3 SP</strong></td>
       <td style="border: 1px solid #8b949e; padding: 10px; vertical-align: top; overflow-wrap: anywhere;">Juli&#225;n P&#233;rez</td>
     </tr>
     <tr>
+      <td style="border: 1px solid #8b949e; padding: 10px; vertical-align: top; overflow-wrap: anywhere;"><strong>TSK-05.5</strong></td>
+      <td style="border: 1px solid #8b949e; padding: 10px; vertical-align: top; overflow-wrap: anywhere;"><strong>HU-08</strong> y <strong>HU-09</strong></td>
+      <td style="border: 1px solid #8b949e; padding: 10px; vertical-align: top; overflow-wrap: anywhere;">Probar notas de la bit&#225;cora, filtros y vista previa de reportes, y archivos exportados a PDF y Excel</td>
+      <td style="border: 1px solid #8b949e; padding: 10px; vertical-align: top; overflow-wrap: anywhere;"><strong>2 SP</strong></td>
+      <td style="border: 1px solid #8b949e; padding: 10px; vertical-align: top; overflow-wrap: anywhere;">Michelle &#193;lvarez</td>
+    </tr>
+    <tr>
       <td style="border: 1px solid #8b949e; padding: 10px; vertical-align: top; overflow-wrap: anywhere;"><strong>TOTAL</strong></td>
       <td style="border: 1px solid #8b949e; padding: 10px; vertical-align: top; overflow-wrap: anywhere;"><strong>HU-08 + HU-09</strong></td>
       <td style="border: 1px solid #8b949e; padding: 10px; vertical-align: top; overflow-wrap: anywhere;"><strong>Suma total de Puntos del Sprint 5</strong></td>
-      <td style="border: 1px solid #8b949e; padding: 10px; vertical-align: top; overflow-wrap: anywhere;"><strong>8 SP</strong></td>
+      <td style="border: 1px solid #8b949e; padding: 10px; vertical-align: top; overflow-wrap: anywhere;"><strong>10 SP</strong></td>
       <td style="border: 1px solid #8b949e; padding: 10px; vertical-align: top; overflow-wrap: anywhere;"><strong>Equipo Completo</strong></td>
     </tr>
   </tbody>
@@ -1231,15 +1246,15 @@ Se conservan los puntos de historia (SP) del Product Backlog. Representan el tam
 | HU-03 | Edición de solicitudes registradas | 3 | Alta | HU-01 y HU-02; reutilización del formulario y sus validaciones. |
 | HU-04 | Actualización de estados y seguimiento | 3 | Alta | HU-01 y HU-02; solicitudes registradas y estructura básica del historial. |
 | HU-05 | Búsqueda y filtros de trámites | 3 | Media | HU-01 y HU-02; datos de prueba para comprobar los filtros. |
-| HU-06 | Gestión de usuarios | 5 | Alta | HU-01; servicio de correo disponible para la invitación contemplada en la historia. |
-| HU-07 | Panel de control | 5 | Baja | HU-02 y HU-04; datos y estados disponibles para calcular indicadores. |
-| HU-08 | Bitácora de observaciones y comentarios | 3 | Media | HU-01, HU-02 y el historial de cambios de estado en HU-04. |
-| HU-09 | Reportes y exportación | 5 | Baja | HU-01, HU-02, HU-04 y criterios de consulta de HU-05. |
-| **Total** | **9 historias de desarrollo** | **40** | | |
+| HU-06 | Gestión de usuarios | 6 | Alta | HU-01; servicio de correo disponible para la invitación contemplada en la historia. |
+| HU-07 | Panel de control | 6 | Baja | HU-02 y HU-04; datos y estados disponibles para calcular indicadores. |
+| HU-08 | Bitácora de observaciones y comentarios | 4 | Media | HU-01, HU-02 y el historial de cambios de estado en HU-04. |
+| HU-09 | Reportes y exportación | 6 | Baja | HU-01, HU-02, HU-04 y criterios de consulta de HU-05. |
+| **Total** | **9 historias de desarrollo** | **44** | | |
 
-El desarrollo suma **40 SP**, distribuidos en cuatro sprints: 13, 9, 10 y 8 SP. Los 11 SP de análisis del Sprint 1 se contabilizan por separado. Los puntos de las tareas técnicas ya están incluidos en sus historias.
+El desarrollo suma **44 SP**, distribuidos en cuatro sprints: 13, 9, 12 y 10 SP. Los 11 SP de análisis del Sprint 1 se contabilizan por separado. Los puntos de las tareas técnicas ya están incluidos en sus historias.
 
-Para esta propuesta se contemplan **cinco sprints: uno de análisis y cuatro de desarrollo**. Los 40 SP se distribuyen en los cuatro sprints de desarrollo con 13, 9, 10 y 8 SP, respectivamente. Esta distribución representa un **promedio planificado de 10 SP por sprint**: (13 + 9 + 10 + 8) ÷ 4. Las estimaciones de la matriz y las duraciones del cronograma sirven de base para proyectar las entregas y los costos del proyecto.
+Para esta propuesta se contemplan **cinco sprints: uno de análisis y cuatro de desarrollo**. Los 44 SP se distribuyen en los cuatro sprints de desarrollo con 13, 9, 12 y 10 SP, respectivamente. Esta distribución representa un **promedio planificado de 11 SP por sprint**: (13 + 9 + 12 + 10) ÷ 4. Las estimaciones de la matriz y las duraciones del cronograma sirven de base para proyectar las entregas y los costos del proyecto.
 
 ## Cronograma de entregas
 
@@ -1255,16 +1270,16 @@ El siguiente gráfico burndown muestra únicamente los puntos que se planifica t
     </tr>
   </thead>
   <tbody>
-    <tr><td style="padding: 12px 32px 12px 16px;">Inicio del proyecto (30/09/2026)</td><td style="padding: 12px 16px; text-align: center;">51</td></tr>
-    <tr><td style="padding: 12px 32px 12px 16px;">Cierre del Sprint 1 (14/10/2026)</td><td style="padding: 12px 16px; text-align: center;">40</td></tr>
-    <tr><td style="padding: 12px 32px 12px 16px;">Cierre del Sprint 2 (28/10/2026)</td><td style="padding: 12px 16px; text-align: center;">27</td></tr>
-    <tr><td style="padding: 12px 32px 12px 16px;">Cierre del Sprint 3 (11/11/2026)</td><td style="padding: 12px 16px; text-align: center;">18</td></tr>
-    <tr><td style="padding: 12px 32px 12px 16px;">Cierre del Sprint 4 (25/11/2026)</td><td style="padding: 12px 16px; text-align: center;">8</td></tr>
+    <tr><td style="padding: 12px 32px 12px 16px;">Inicio del proyecto (30/09/2026)</td><td style="padding: 12px 16px; text-align: center;">55</td></tr>
+    <tr><td style="padding: 12px 32px 12px 16px;">Cierre del Sprint 1 (14/10/2026)</td><td style="padding: 12px 16px; text-align: center;">44</td></tr>
+    <tr><td style="padding: 12px 32px 12px 16px;">Cierre del Sprint 2 (28/10/2026)</td><td style="padding: 12px 16px; text-align: center;">31</td></tr>
+    <tr><td style="padding: 12px 32px 12px 16px;">Cierre del Sprint 3 (11/11/2026)</td><td style="padding: 12px 16px; text-align: center;">22</td></tr>
+    <tr><td style="padding: 12px 32px 12px 16px;">Cierre del Sprint 4 (25/11/2026)</td><td style="padding: 12px 16px; text-align: center;">10</td></tr>
     <tr><td style="padding: 12px 32px 12px 16px;">Cierre del Sprint 5 (09/12/2026)</td><td style="padding: 12px 16px; text-align: center;">0</td></tr>
   </tbody>
 </table>
 
-El proyecto inicia con **51 SP pendientes: 11 de análisis y 40 de desarrollo**. Al cierre del Sprint 1 se planifica completar los 11 SP de análisis, por lo que **quedan 40 SP pendientes**. Los siguientes sprints reducen ese total hasta llegar a cero. Cada historia se planifica completa dentro de su sprint. Las fechas y entregables de los cinco sprints se detallan a continuación.
+El proyecto inicia con **55 SP pendientes: 11 de análisis y 44 de desarrollo**. Al cierre del Sprint 1 se planifica completar los 11 SP de análisis, por lo que **quedan 44 SP pendientes**. Los siguientes sprints reducen ese total hasta llegar a cero. Cada historia se planifica completa dentro de su sprint. Las fechas y entregables de los cinco sprints se detallan a continuación.
 
 <table style="width: 100%; border-collapse: collapse;" border="1" cellpadding="10">
   <thead><tr><th>Sprint</th><th>Período</th><th>Historia / trabajo</th><th>SP</th><th>Entregable esperado</th><th>Hito de revisión</th></tr></thead>
@@ -1296,18 +1311,18 @@ El proyecto inicia con **51 SP pendientes: 11 de análisis y 40 de desarrollo**.
     <tr>
       <td rowspan="2" style="vertical-align: middle; text-align: center;"><strong>Sprint 4</strong><br><br></td>
       <td rowspan="2" style="vertical-align: middle;">11/11/2026 – 25/11/2026</td>
-      <td><strong>HU-06: Gestión de usuarios</strong></td><td style="text-align: center;">5</td><td>Creación, edición y desactivación de usuarios, validaciones, correo de acceso y restricciones al colaborador.</td><td><strong>25/11/2026</strong><br>Revisión de usuarios, validaciones, correo y permisos.</td>
+      <td><strong>HU-06: Gestión de usuarios</strong></td><td style="text-align: center;">6</td><td>Creación, edición y desactivación de usuarios, validaciones, correo de acceso y restricciones al colaborador.</td><td><strong>25/11/2026</strong><br>Revisión de usuarios, validaciones, correo y permisos.</td>
     </tr>
     <tr>
-      <td><strong>HU-07: Panel de control</strong></td><td style="text-align: center;">5</td><td>Panel administrativo con indicadores, gráficas y filtros por fecha, colaborador y aseguradora.</td><td><strong>25/11/2026</strong><br>Revisión de indicadores, filtros y acceso exclusivo del administrador.</td>
+      <td><strong>HU-07: Panel de control</strong></td><td style="text-align: center;">6</td><td>Panel administrativo con indicadores, gráficas y filtros por fecha, colaborador y aseguradora.</td><td><strong>25/11/2026</strong><br>Revisión de indicadores, filtros y acceso exclusivo del administrador.</td>
     </tr>
     <tr>
       <td rowspan="2" style="vertical-align: middle; text-align: center;"><strong>Sprint 5</strong><br><br></td>
       <td rowspan="2" style="vertical-align: middle;">25/11/2026 – 09/12/2026</td>
-      <td><strong>HU-08: Bitácora de observaciones</strong></td><td style="text-align: center;">3</td><td>Notas validadas y conservadas en orden cronológico, con autor, fecha y hora.</td><td><strong>09/12/2026</strong><br>Revisión de notas, validaciones y conservación del historial.</td>
+      <td><strong>HU-08: Bitácora de observaciones</strong></td><td style="text-align: center;">4</td><td>Notas validadas y conservadas en orden cronológico, con autor, fecha y hora.</td><td><strong>09/12/2026</strong><br>Revisión de notas, validaciones y conservación del historial.</td>
     </tr>
     <tr>
-      <td><strong>HU-09: Reportes y exportación</strong></td><td style="text-align: center;">5</td><td>Reportes administrativos con filtros, vista previa y exportación a PDF y Excel.</td><td><strong>09/12/2026</strong><br>Revisión de filtros, fechas, vista previa y archivos exportados.</td>
+      <td><strong>HU-09: Reportes y exportación</strong></td><td style="text-align: center;">6</td><td>Reportes administrativos con filtros, vista previa y exportación a PDF y Excel.</td><td><strong>09/12/2026</strong><br>Revisión de filtros, fechas, vista previa y archivos exportados.</td>
     </tr>
   </tbody>
 </table>
@@ -1589,7 +1604,7 @@ El acta de cierre del Sprint 1, con la Sprint Review y la Sprint Retrospective, 
 
 #### Ítem de Product Backlog para CR-01
 
-**PBI-CR-01 · Confirmar un envío repetido sin duplicar el trámite.** Este ítem especifica el cambio aprobado en el escenario simulado. Está vinculado a **HU-02** y desarrolla la mitigación **RSK-13**: al aprobarse CR-01, la fila de RSK-13 del Product Backlog pasa al Sprint 5. Su estimación se confirma en el refinamiento; hasta entonces el Sprint 5 mantiene sus 8 SP. Si se confirma, se incorporará al sprint tras estimarlo y los puntos pendientes y el burndown se ajustarán en ese momento.
+**PBI-CR-01 · Confirmar un envío repetido sin duplicar el trámite.** Este ítem especifica el cambio aprobado en el escenario simulado. Está vinculado a **HU-02** y desarrolla la mitigación **RSK-13**: al aprobarse CR-01, la fila de RSK-13 del Product Backlog pasa al Sprint 5. Su estimación se confirma en el refinamiento; hasta entonces el Sprint 5 mantiene sus 10 SP. Si se confirma, se incorporará al sprint tras estimarlo y los puntos pendientes y el burndown se ajustarán en ese momento.
 
 - **Criterio de aceptación 1.** Si el servidor guarda un trámite y se pierde la confirmación, al reenviar el mismo intento el sistema devuelve el número del trámite guardado y existe un solo registro.
 - **Criterio de aceptación 2.** Si el usuario inicia una solicitud distinta, el sistema la procesa como un nuevo trámite.
