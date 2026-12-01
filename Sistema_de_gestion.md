@@ -607,15 +607,15 @@ El *Product Backlog* reúne todas las funcionalidades estimadas en Puntos de His
 
 | ID | Historia de usuario / mitigación | Prioridad | Estimación | Sprint Asignado | Estado |
 | :--- | :--- | :---: | :---: | :---: | :---: |
-| **HU-01** | Autenticación segura y control de acceso por roles | Alta | 8 SP | Sprint 2 | Pendiente |
-| **HU-02** | Registro centralizado de solicitudes de clientes | Alta | 5 SP | Sprint 2 | Pendiente |
-| **HU-03** | Edición de solicitudes registradas | Alta | 3 SP | Sprint 3 | Pendiente |
-| **HU-04** | Actualización de estados y seguimiento de solicitudes | Alta | 3 SP | Sprint 3 | Pendiente |
-| **HU-05** | Búsqueda y filtros de solicitudes de clientes | Media | 3 SP | Sprint 3 | Pendiente |
-| **HU-06** | Gestión y administración de usuarios del sistema | Alta | 6 SP | Sprint 4 | Pendiente |
-| **HU-07** | Panel de control y visualización de métricas de solicitudes | Baja | 6 SP | Sprint 4 | Pendiente |
-| **HU-08** | Registro de historial y observaciones cronológicas de la solicitud | Media | 4 SP | Sprint 5 | Pendiente |
-| **HU-09** | Generación y exportación de reportes de trámites de atención | Baja | 6 SP | Sprint 5 | Pendiente |
+| **HU-01** | Autenticación segura y control de acceso por roles | Alta | 8 SP | Sprint 2 | Terminado |
+| **HU-02** | Registro centralizado de solicitudes de clientes | Alta | 5 SP | Sprint 2 | Terminado |
+| **HU-03** | Edición de solicitudes registradas | Alta | 3 SP | Sprint 3 | Terminado |
+| **HU-04** | Actualización de estados y seguimiento de solicitudes | Alta | 3 SP | Sprint 3 | Terminado |
+| **HU-05** | Búsqueda y filtros de solicitudes de clientes | Media | 3 SP | Sprint 3 | Terminado |
+| **HU-06** | Gestión y administración de usuarios del sistema | Alta | 6 SP | Sprint 4 | Terminado |
+| **HU-07** | Panel de control y visualización de métricas de solicitudes | Baja | 6 SP | Sprint 4 | Terminado |
+| **HU-08** | Registro de historial y observaciones cronológicas de la solicitud | Media | 4 SP | Sprint 5 | En proceso |
+| **HU-09** | Generación y exportación de reportes de trámites de atención | Baja | 6 SP | Sprint 5 | En proceso |
 | **RSK-01** | Actualización de permisos de sesiones abiertas | Alta | Por estimar | Sin asignar | Pendiente |
 | **RSK-04** | Revisión de cambios en campos y reglas | Alta | Por estimar | Sin asignar | Pendiente |
 | **RSK-07** | Coordinación de cambios en la base de datos | Alta | Por estimar | Sin asignar | Pendiente |
@@ -876,7 +876,7 @@ A continuación se detalla la distribución del trabajo a lo largo de los Sprint
 ---
 
 #### Sprint 2 — Autenticación y Módulo de Registro de Solicitudes
-* **Estado:** Planificado / En Proceso.
+* **Estado:** Finalizado y completado.
 * **Duración:** 2 semanas (14/10/2026 – 28/10/2026) | (13 SP)
 * **Meta del Sprint:** Implementar el módulo de autenticación con control de roles y el formulario funcional de registro centralizado de solicitudes con asignación automática.
 
@@ -956,7 +956,7 @@ A continuación se detalla la distribución del trabajo a lo largo de los Sprint
 ---
 
 #### Sprint 3 — Gestión de Estados, Seguimiento y Búsqueda con Filtros
-* **Estado:** Planificado.
+* **Estado:** Finalizado y completado.
 * **Duración:** 2 semanas (28/10/2026 – 11/11/2026) | (9 SP)
 * **Meta del Sprint:** Desarrollar la bandeja de solicitudes para editar sus datos, actualizar estados y buscar trámites mediante filtros.
 
@@ -1036,7 +1036,7 @@ A continuación se detalla la distribución del trabajo a lo largo de los Sprint
 ---
 
 #### Sprint 4 — Módulo de Administración de Usuarios y Panel de Control
-* **Estado:** Planificado.
+* **Estado:** Finalizado y completado.
 * **Duración:** 2 semanas (11/11/2026 – 25/11/2026) | (12 SP)
 * **Meta del Sprint:** Implementar las funcionalidades exclusivas del Administrador para la gestión del personal y la visualización del panel general de métricas.
 
@@ -1109,7 +1109,7 @@ A continuación se detalla la distribución del trabajo a lo largo de los Sprint
 ---
 
 #### Sprint 5 — Bitácora Avanzada, Reportes y Cierre del Sistema
-* **Estado:** Planificado.
+* **Estado:** En proceso.
 * **Duración:** 2 semanas (25/11/2026 – 09/12/2026) | (10 SP)
 * **Meta del Sprint:** Integrar el historial de observaciones cronológicas, la generación de reportes gerenciales y realizar el cierre del proyecto.
 * **Nota:** Si se confirma la solicitud de cambio CR-01 (mitigación RSK-13), se incorporará a este sprint tras estimarla; los puntos pendientes y el burndown se ajustarán en ese momento.
@@ -1524,27 +1524,38 @@ La imagen ubica los riesgos del registro según su probabilidad e impacto. Verde
 
 ## Plan de mitigación
 
-Se atienden primero los riesgos de prioridad alta. Las mitigaciones de los nueve riesgos de prioridad alta se registran por su nombre e ID RSK como filas del [Product Backlog Inicial](#1-product-backlog-inicial); las de prioridad media y baja permanecen solo en esta tabla, donde se presenta el detalle de cada respuesta. Ninguna está asignada a los sprints, salvo RSK-13, que se activó en el caso simulado del [Registro de Solicitudes de Cambio](#registro-de-solicitudes-de-cambio) (CR-01). Si otro riesgo ocurre y requiere atención, la acción correspondiente se incorporará al Sprint Backlog. Las fechas de revisión son previstas y las acciones quedan pendientes de ejecución.
+Se atienden primero los riesgos de prioridad alta. Las mitigaciones de los nueve riesgos de prioridad alta se registran por su nombre e ID RSK como filas del [Product Backlog Inicial](#1-product-backlog-inicial); las de prioridad media y baja permanecen solo en esta tabla, donde se presenta el detalle de cada respuesta. Ninguna está asignada a los sprints, salvo RSK-13, que se activó en el caso simulado del [Registro de Solicitudes de Cambio](#registro-de-solicitudes-de-cambio) (CR-01). Si otro riesgo ocurre y requiere atención, la acción correspondiente se incorporará al Sprint Backlog. Las fechas de revisión son previstas y las acciones quedan pendientes de ejecución. Cada riesgo indica su estrategia de respuesta (evitar, mitigar, transferir o aceptar), el plan de contingencia que se aplica si el riesgo ocurre y el riesgo residual esperado después de aplicar la acción.
 
-| Riesgo | Respuesta | Dueño | Fecha de revisión | Disparador |
-| --- | --- | --- | --- | --- |
-| R-01 | **Mitigación (RSK-01):** Al cambiar un rol, renovar los permisos de la sesión y comprobar el cambio sin cerrar el navegador. | Julián Pérez | 18/11/2026 | Una cuenta conserva funciones de administrador después de cambiarla a colaborador. |
-| R-02 | **Mitigación (RSK-02):** Preparar una muestra con textos largos y ajustar los saltos de línea y de página del PDF. | Julián Pérez | 02/12/2026 | En la muestra exportada aparecen textos cortados o superpuestos. |
-| R-03 | **Mitigación (RSK-03):** Programar copias de seguridad y ensayar la recuperación en una base separada. | Julián Pérez | 11/11/2026 | La base de datos pierde información o no puede recuperarse con la copia disponible. |
-| R-04 | **Mitigación (RSK-04):** Confirmar campos y reglas con ejemplos antes de desarrollar; registrar y estimar las solicitudes de cambio. | Seidy Alanis | 11/11/2026 | Se solicita cambiar una regla o un campo ya desarrollado. |
-| R-05 | **Mitigación (RSK-05):** Revisar formularios, filtros y gráficos en los navegadores y tamaños de pantalla acordados con la corredora. | Víctor Díaz | 11/11/2026 | En un dispositivo previsto para el uso no se puede utilizar un campo, filtro o botón necesario. |
-| R-06 | **Mitigación (RSK-06):** Probar las consultas con un volumen representativo, mostrar resultados por páginas y revisar los campos de búsqueda. | Julián Pérez | 11/11/2026 | La carga del listado supera cinco segundos en las pruebas de volumen. |
-| R-07 | **Mitigación (RSK-07):** Acordar la estructura de datos, guardar los cambios de la base en scripts y probarlos en un entorno compartido antes de integrarlos. | Julián Pérez | 11/11/2026 | Un módulo deja de guardar o consultar después de cambiar la estructura de datos. |
-| R-08 | **Mitigación (RSK-08):** Confirmar con la corredora las opciones de los catálogos de aseguradoras, canales y prioridades, y acordar quién solicita y realiza sus actualizaciones. | Seidy Alanis | 11/11/2026 | Al registrar una solicitud se necesita una opción que no aparece en una lista desplegable. |
-| R-09 | **Mitigación (RSK-09):** Guardar el estado y su historial en una sola operación y simular una interrupción entre ambos pasos. | Julián Pérez | 11/11/2026 | Al simular la interrupción, el estado y el último movimiento del historial no coinciden. |
-| R-10 | **Mitigación (RSK-10):** Acordar el tratamiento de tildes y espacios y conservar las pólizas como identificadores; preparar ejemplos de búsqueda. | Seidy Alanis | 11/11/2026 | Un caso existente no aparece por diferencias de escritura o por perder ceros de la póliza. |
-| R-11 | **Mitigación (RSK-11):** Confirmar la cuota del servicio, registrar envíos fallidos y permitir reintentos sin crear otra cuenta. | Julián Pérez | 18/11/2026 | El proveedor rechaza un envío por límite o indisponibilidad. |
-| R-12 | **Mitigación (RSK-12):** Definir una zona horaria común y preparar casos cercanos a medianoche para historial, panel y reportes. | Julián Pérez | 25/11/2026 | Un movimiento aparece en un día distinto al esperado en el historial, el panel o el reporte. |
-| R-13 | **Mitigación (RSK-13):** Bloquear el botón durante el envío y controlar en el servidor que un reintento del mismo envío no cree otra solicitud. | Julián Pérez | 11/11/2026 | Un doble clic o un reintento tras perder la respuesta crea más de una solicitud. |
-| R-14 | **Mitigación (RSK-14):** Excluir contraseñas y tokens de los registros y revisar los archivos de diagnóstico antes de compartirlos. | Michelle Álvarez | 11/11/2026 | Se encuentra una contraseña o un token completo en un registro o archivo compartido. |
-| R-15 | **Mitigación (RSK-15):** Detectar si la solicitud cambió desde que se abrió y pedir recargar antes de aceptar un guardado desactualizado. | Julián Pérez | 11/11/2026 | La prueba con dos sesiones reemplaza silenciosamente un cambio reciente. |
-| R-16 | **Mitigación (RSK-16):** Revocar las sesiones al desactivar una cuenta y verificar que sus consultas posteriores sean rechazadas. | Julián Pérez | 18/11/2026 | Una sesión abierta antes de desactivar la cuenta todavía permite consultar información. |
-| R-17 | **Mitigación (RSK-17):** Revisar licencia y requisitos y realizar una prueba corta de PDF y Excel en el servidor previsto antes de desarrollar la exportación completa. | Julián Pérez | 25/11/2026 | La prueba falla en el servidor o la licencia impide el uso previsto. |
+| Riesgo | Estrategia y acción | Dueño | Fecha de revisión | Disparador | Plan de contingencia | Riesgo residual |
+| --- | --- | --- | --- | --- | --- | :---: |
+| R-01 | **Mitigar (RSK-01):** Al cambiar un rol, renovar los permisos de la sesión y comprobar el cambio sin cerrar el navegador. | Julián Pérez | 18/11/2026 | Una cuenta conserva funciones de administrador después de cambiarla a colaborador. | Cerrar manualmente las sesiones del usuario afectado y revisar las acciones realizadas con el rol anterior. | Bajo |
+| R-02 | **Aceptar (RSK-02):** Preparar una muestra con textos largos y ajustar los saltos de línea y de página del PDF. | Julián Pérez | 02/12/2026 | En la muestra exportada aparecen textos cortados o superpuestos. | Entregar el reporte en Excel, que conserva el texto completo, mientras se corrige el formato del PDF. | Bajo |
+| R-03 | **Mitigar (RSK-03):** Programar copias de seguridad y ensayar la recuperación en una base separada. | Julián Pérez | 11/11/2026 | La base de datos pierde información o no puede recuperarse con la copia disponible. | Restaurar la última copia de seguridad y volver a registrar las solicitudes posteriores a partir de sus canales de origen. | Bajo |
+| R-04 | **Mitigar (RSK-04):** Confirmar campos y reglas con ejemplos antes de desarrollar; registrar y estimar las solicitudes de cambio. | Seidy Alanis | 11/11/2026 | Se solicita cambiar una regla o un campo ya desarrollado. | Tramitar el cambio en el Registro de Solicitudes de Cambio; la Product Owner reprioriza y pospone historias de menor prioridad si es necesario. | Medio |
+| R-05 | **Aceptar (RSK-05):** Revisar formularios, filtros y gráficos en los navegadores y tamaños de pantalla acordados con la corredora. | Víctor Díaz | 11/11/2026 | En un dispositivo previsto para el uso no se puede utilizar un campo, filtro o botón necesario. | Usar temporalmente una computadora para esa función mientras se corrige la pantalla. | Bajo |
+| R-06 | **Aceptar (RSK-06):** Probar las consultas con un volumen representativo, mostrar resultados por páginas y revisar los campos de búsqueda. | Julián Pérez | 11/11/2026 | La carga del listado supera cinco segundos en las pruebas de volumen. | Limitar la búsqueda por rango de fechas y agregar índices a los campos más consultados. | Bajo |
+| R-07 | **Mitigar (RSK-07):** Acordar la estructura de datos, guardar los cambios de la base en scripts y probarlos en un entorno compartido antes de integrarlos. | Julián Pérez | 11/11/2026 | Un módulo deja de guardar o consultar después de cambiar la estructura de datos. | Revertir el último script aplicado y volver a la versión integrada anterior hasta corregir el módulo afectado. | Medio |
+| R-08 | **Mitigar (RSK-08):** Confirmar con la corredora las opciones de los catálogos de aseguradoras, canales y prioridades, y acordar quién solicita y realiza sus actualizaciones. | Seidy Alanis | 11/11/2026 | Al registrar una solicitud se necesita una opción que no aparece en una lista desplegable. | Registrar la solicitud con la opción más cercana, anotar el dato correcto en las observaciones y solicitar al equipo de desarrollo la actualización del catálogo. | Bajo |
+| R-09 | **Evitar (RSK-09):** Guardar el estado y su historial en una sola operación y simular una interrupción entre ambos pasos. | Julián Pérez | 11/11/2026 | Al simular la interrupción, el estado y el último movimiento del historial no coinciden. | Corregir manualmente el estado del caso y registrar una observación que explique la corrección. | Bajo |
+| R-10 | **Mitigar (RSK-10):** Acordar el tratamiento de tildes y espacios y conservar las pólizas como identificadores; preparar ejemplos de búsqueda. | Seidy Alanis | 11/11/2026 | Un caso existente no aparece por diferencias de escritura o por perder ceros de la póliza. | Localizar el caso con otros filtros (estado, aseguradora o canal) y corregir el dato mal escrito. | Bajo |
+| R-11 | **Mitigar (RSK-11):** Confirmar la cuota del servicio, registrar envíos fallidos y permitir reintentos sin crear otra cuenta. | Julián Pérez | 18/11/2026 | El proveedor rechaza un envío por límite o indisponibilidad. | Enviar el acceso manualmente desde el correo de la corredora; si el problema persiste, cambiar de proveedor según el plan de salida de AD-03. | Medio |
+| R-12 | **Evitar (RSK-12):** Definir una zona horaria común y preparar casos cercanos a medianoche para historial, panel y reportes. | Julián Pérez | 25/11/2026 | Un movimiento aparece en un día distinto al esperado en el historial, el panel o el reporte. | Corregir la hora de los registros afectados con la diferencia horaria conocida y volver a generar los reportes. | Bajo |
+| R-13 | **Evitar (RSK-13):** Bloquear el botón durante el envío y controlar en el servidor que un reintento del mismo envío no cree otra solicitud. | Julián Pérez | 11/11/2026 | Un doble clic o un reintento tras perder la respuesta crea más de una solicitud. | Finalizar el trámite duplicado con una observación que remita al original e informar al Administrador para que lo excluya al interpretar el panel y los reportes. | Bajo |
+| R-14 | **Evitar (RSK-14):** Excluir contraseñas y tokens de los registros y revisar los archivos de diagnóstico antes de compartirlos. | Michelle Álvarez | 11/11/2026 | Se encuentra una contraseña o un token completo en un registro o archivo compartido. | Cambiar de inmediato la contraseña o revocar el token expuesto y eliminar el archivo compartido. | Bajo |
+| R-15 | **Mitigar (RSK-15):** Detectar si la solicitud cambió desde que se abrió y pedir recargar antes de aceptar un guardado desactualizado. | Julián Pérez | 11/11/2026 | La prueba con dos sesiones reemplaza silenciosamente un cambio reciente. | Avisar a ambos colaboradores y volver a ingresar el cambio perdido a partir de la información del trámite. | Bajo |
+| R-16 | **Mitigar (RSK-16):** Revocar las sesiones al desactivar una cuenta y verificar que sus consultas posteriores sean rechazadas. | Julián Pérez | 18/11/2026 | Una sesión abierta antes de desactivar la cuenta todavía permite consultar información. | Cerrar desde el servidor todas las sesiones activas de la cuenta y revisar la información consultada. | Bajo |
+| R-17 | **Mitigar (RSK-17):** Revisar licencia y requisitos y realizar una prueba corta de PDF y Excel en el servidor previsto antes de desarrollar la exportación completa. | Julián Pérez | 25/11/2026 | La prueba falla en el servidor o la licencia impide el uso previsto. | Reemplazar la biblioteca por otra de código abierto según el plan de salida de AD-04; mientras tanto, exportar en CSV. | Bajo |
+
+### Adquisiciones críticas
+
+Se consideran críticas las adquisiciones cuya falla detiene el sistema o una de sus funciones principales. Los proveedores indicados son propuestas iniciales y se confirmarán con el Encargado de TI y la Gerencia antes de contratar.
+
+| ID | Proveedor propuesto | Tipo de contrato | Plan de salida |
+| --- | --- | --- | --- |
+| AD-03 · Correo electrónico (SMTP) | Servicio de correo transaccional con cuota gratuita (por ejemplo, Brevo o SendGrid), o el correo corporativo de la corredora. | Términos de servicio del proveedor (contrato de adhesión), plan gratuito o suscripción mensual sin permanencia. | El sistema usa el protocolo estándar SMTP y guarda las credenciales en la configuración, no en el código. Para cambiar de proveedor se actualiza la configuración y se reenvían las invitaciones pendientes desde el registro de envíos fallidos. |
+| AD-04 · Exportación a PDF y Excel | Biblioteca de código abierto con licencia permisiva (MIT, BSD o Apache), elegida según el lenguaje del backend. | Licencia de software libre, sin costo ni contrato con un proveedor. | La exportación se concentra en un solo módulo del backend. Si la biblioteca deja de funcionar o cambia su licencia, se reemplaza solo ese módulo y se repiten las pruebas de HU-09 con los mismos filtros. |
+| AD-05 · Hosting y base de datos | Servidor de la empresa, si el Encargado de TI lo confirma; si no, un proveedor de nube con base de datos administrada (por ejemplo, Render o DigitalOcean). | Suscripción mensual por consumo, sin permanencia mínima. | La base de datos es relacional estándar (SQL) y los cambios de estructura se guardan en scripts. Se mantienen copias de seguridad periódicas en formato exportable; para migrar se restaura la última copia en el nuevo servidor y se verifica la integridad de las solicitudes y el historial antes de apuntar el dominio. |
+| AD-06 · Dominio web | Registrador de dominios a nombre de la corredora. | Registro anual renovable. | El dominio se registra a nombre de la empresa, no de un integrante del equipo. Para cambiar de registrador se solicita el código de transferencia y se actualizan los registros DNS. |
 
 ---
 
