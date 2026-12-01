@@ -165,6 +165,7 @@ Este historial registra las entregas y los cambios importantes del documento. Un
 
 [Semana 9](#semana-9)
 
+- [Matriz de responsabilidades (RACI)](#matriz-de-responsabilidades-raci)
 - [Acta de Sprint Review y Sprint Retrospective](#acta-de-sprint-review-y-sprint-retrospective)
 
 [Semana 10](#semana-10)
@@ -347,7 +348,7 @@ El Canvas del Proyecto sintetiza los aspectos fundamentales de gobernanza, alcan
 
 ### Registro de interesados
 
-Las actitudes y puntuaciones son estimaciones iniciales pendientes de validar. La existencia y las atribuciones del encargado o área de TI están por confirmar.
+Las actitudes y puntuaciones son estimaciones iniciales pendientes de validar.
 
 | Interesado | Rol / relación | Necesidad | Poder (1–5) | Interés (1–5) | Actitud | Estrategia |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -376,7 +377,7 @@ Las puntuaciones del registro se justifican de la siguiente manera:
 - **Clientes de la corredora — Poder 2, interés 3:** no interactúan con el sistema ni poseen usuarios en la plataforma. Su interés es medio ya que se enfoca en recibir respuestas oportunas a través de las consultas que realicen al colaborador por los canales tradicionales (llamadas, WhatsApp, correo o presencial).
 - **Compañías aseguradoras — Poder 3, interés 2:** operan de forma independiente a la plataforma y reciben las solicitudes por sus propios canales oficiales, por lo que no interactúan con el software de la corredora.
 - **Equipo desarrollador — Poder 3, interés 5:** propone soluciones y determina su viabilidad técnica, pero no aprueba por sí solo recursos o cambios de alcance. Su interés es muy alto porque es responsable de construir el sistema.
-- **Encargado/área de TI — Poder 4, interés 4:** se supone que puede condicionar la implementación según la infraestructura y el soporte disponibles. Esta valoración debe confirmarse; si su función fuera únicamente consultiva, su poder sería menor.
+- **Encargado/área de TI — Poder 4, interés 4:** puede condicionar la implementación según la infraestructura y el soporte disponibles.
 
 ### Mapa Poder–Interés
 
@@ -411,7 +412,7 @@ Son los usuarios operativos finales que ingresan las solicitudes; su adopción d
 
 #### **- Encargado/área de TI (Alto poder y alto interés)**
 
-Si se confirma su existencia y autoridad, participará en la validación de la factibilidad técnica, las condiciones de infraestructura y la seguridad de la información.
+Participará en la validación de la factibilidad técnica, las condiciones de infraestructura y la seguridad de la información.
 
 **Involucramiento:** 
 
@@ -1389,7 +1390,7 @@ El plan de comunicación define qué información recibe cada interesado, con qu
 | Empresa corredora de seguros | 5 / 5 | Beneficio esperado y aprobación de las entregas. | Sprint Review e informe de cierre. | Cada dos semanas / al cierre del proyecto. | Por medio de la Gerencia. | Seidy Alanis |
 | Administradores | 4 / 5 | Permisos, estados de las solicitudes, panel de control y reportes. | Sprint Review y validación funcional. | Cada dos semanas. | Reunión y demostración del sistema. | Walbyn González |
 | Colaboradores | 3 / 5 | Prototipos de pantallas, fechas de pruebas y capacitación. | Sesión de diseño y pruebas de usabilidad. | Cada dos semanas. | Reunión presencial y WhatsApp para coordinar. | Seidy Alanis |
-| Encargado/área de TI (si se confirma su existencia) | 4 / 4 | Requisitos técnicos, hosting, base de datos, respaldos y seguridad. | Mesa de trabajo técnica. | Al inicio, a mitad del desarrollo y antes del despliegue. | Reunión y correo. | Walbyn González |
+| Encargado/área de TI | 4 / 4 | Requisitos técnicos, hosting, base de datos, respaldos y seguridad. | Mesa de trabajo técnica. | Al inicio, a mitad del desarrollo y antes del despliegue. | Reunión y correo. | Walbyn González |
 | Equipo desarrollador | 3 / 5 | Avance diario, bloqueos y prioridades del sprint. | Daily Scrum, Sprint Planning, Sprint Review y Retrospectiva. | Diaria / cada dos semanas. | WhatsApp del equipo y tablero Kanban. | Equipo desarrollador |
 | Clientes de la corredora | 2 / 3 | Estado de su trámite (de forma indirecta). | Sin comunicación directa del proyecto. | — | Por medio del colaborador, por los canales tradicionales. | — |
 | Compañías aseguradoras | 3 / 2 | Ninguna del proyecto. | Sin comunicación directa del proyecto. | — | — | — |
@@ -1423,7 +1424,7 @@ Los clientes y las compañías aseguradoras no reciben comunicación directa del
 | Cambios al alcance de todo el proyecto (el definido en el acta de inicio) | Sprint Review | Gerencia |
 | Decisiones técnicas del desarrollo | Daily Scrum o reunión técnica del equipo | Equipo desarrollador |
 | Infraestructura, hosting y seguridad | Mesa de trabajo técnica | Equipo desarrollador y Encargado de TI |
-| Aceptación de un incremento | Sprint Review | Product Owner y Gerencia |
+| Aceptación de un incremento | Sprint Review | Product Owner (con retroalimentación de la Gerencia) |
 | Cambios de presupuesto o fechas | Sprint Review | Gerencia |
 | Mejoras al proceso de trabajo | Sprint Retrospective | Equipo desarrollador |
 
@@ -1518,7 +1519,7 @@ La estrategia de validación define cómo se comprueba que cada incremento cumpl
 | **Pruebas de usabilidad** | Que los colaboradores pueden registrar, consultar y actualizar solicitudes sin dificultad. | Seidy Alanis, con los colaboradores de la corredora. | En las sesiones de diseño cada dos semanas. | Observaciones registradas y ajustes incorporados al Product Backlog. |
 | **Validación del incremento** | Que el incremento del sprint responde a las necesidades del negocio. | Product Owner, Gerencia y Administradores. | En la Sprint Review de cada sprint. | Acta de la Sprint Review con la aceptación o las observaciones. |
 
-**Un incremento se considera validado cuando:** todas sus historias están en «Hecho», cumplen el 100 % de sus criterios de aceptación y los criterios de calidad relacionados. Además, la Product Owner y la Gerencia lo aceptan en la Sprint Review.
+**Un incremento se considera validado cuando:** todas sus historias están en «Hecho», cumplen el 100 % de sus criterios de aceptación y los criterios de calidad relacionados. Además, la Product Owner lo acepta en la Sprint Review, con la retroalimentación de la Gerencia.
 
 ---
 
@@ -1592,6 +1593,32 @@ Se consideran críticas las adquisiciones cuya falla detiene el sistema o una de
 ---
 
 ## Semana 9
+
+### Matriz de responsabilidades (RACI)
+
+La matriz RACI indica la participación de cada rol del equipo y de los interesados clave en las actividades principales del proyecto. Cada actividad tiene un único responsable de aprobarla (A).
+
+**R** = Responsable (realiza la actividad) · **A** = Aprueba (rinde cuentas por el resultado) · **C** = Consultado (aporta información antes de decidir) · **I** = Informado (conoce el resultado) · **—** = No participa
+
+| Actividad | Product Owner | Scrum Master | Developers | QA | Interesados |
+| --- | :---: | :---: | :---: | :---: | :---: |
+| Definir y priorizar el Product Backlog | A/R | C | C | C | C |
+| Planificar el sprint y su Sprint Backlog | A | C | R | R | I |
+| Definir y cumplir la Definition of Done | C | C | A/R | R | I |
+| Estimar las historias | C | C | A/R | R | I |
+| Facilitar los eventos Scrum y eliminar impedimentos | I | A/R | C | C | — |
+| Diseñar e implementar las interfaces | C | I | A/R | I | — |
+| Implementar la lógica, la base de datos y la seguridad | C | I | A/R | I | C |
+| Probar las historias y registrar defectos | I | I | R | A/R | — |
+| Validar la usabilidad de las pantallas | A/R | I | C | C | C |
+| Integrar las funcionalidades en la rama principal | I | I | A/R | C | — |
+| Aceptar el incremento en la Sprint Review | A/R | C | I | I | C |
+| Informar el avance a la Gerencia | A/R | C | I | I | I |
+| Gestionar los riesgos y sus mitigaciones | R | A | R | R | C |
+| Definir la infraestructura, el hosting y los respaldos | I | C | R | — | A |
+| Aprobar cambios de alcance del proyecto, presupuesto o fechas | R | C | I | I | A |
+
+**Nota:** Developers: Víctor Díaz (frontend) y Julián Pérez (backend). Interesados: Gerencia, Encargado de TI, Administradores y Colaboradores; el Encargado de TI aprueba la infraestructura y la Gerencia, los cambios de alcance, presupuesto o fechas.
 
 ### Acta de Sprint Review y Sprint Retrospective
 El acta de cierre del Sprint 1, con la Sprint Review y la Sprint Retrospective, se detalla en el apartado [Acta de cierre del Sprint 1](#acta-de-cierre-del-sprint-1).
