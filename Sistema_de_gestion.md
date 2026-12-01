@@ -148,6 +148,8 @@ Este historial registra las entregas y los cambios importantes del documento. Un
   - [3. Reglas del equipo](#3-reglas-del-equipo)
   - [4. Escalamiento de impedimentos y conflictos](#4-escalamiento-de-impedimentos-y-conflictos)
 
+- [Criterios de calidad](#criterios-de-calidad)
+
 - [Tablero Kanban en Jira](#tablero-kanban-en-jira)
   - [Definición de Terminado (DoD) del desarrollo](#definición-de-terminado-dod-del-desarrollo)
   - [Columnas del tablero](#columnas-del-tablero)
@@ -1442,6 +1444,20 @@ Todo acuerdo tomado por WhatsApp o en una reunión se registra por escrito, medi
 4. El conflicto y su resolución se revisan en la Sprint Retrospective para evitar que se repita.
 
 
+
+## Criterios de calidad
+
+Los criterios de calidad definen las condiciones que debe cumplir el sistema en su conjunto, además de los criterios de aceptación de cada historia de usuario. Cada criterio es verificable y se comprueba al probar las historias de usuario con las que se relaciona.
+
+| ID | Criterio de calidad | Cómo se verifica | Relación |
+| --- | --- | --- | --- |
+| CC-01 | **Seguridad de las contraseñas:** ninguna contraseña se almacena en texto legible. | Al revisar la tabla de usuarios, todas las contraseñas aparecen cifradas con bcrypt. | HU-01 |
+| CC-02 | **Control de acceso por rol:** un Colaborador no puede consultar ni modificar funciones exclusivas del Administrador. | En las pruebas por rol, el 100 % de los intentos de un Colaborador de entrar a gestión de usuarios, panel de control o reportes, incluso por URL directa, es rechazado. | HU-01, HU-06, HU-07, HU-09 |
+| CC-03 | **Rendimiento:** las consultas responden en un tiempo aceptable con un volumen representativo de datos. | El listado y la búsqueda de solicitudes cargan en menos de 5 segundos en las pruebas de volumen. | HU-05 |
+| CC-04 | **Trazabilidad:** cada cambio de estado queda registrado de forma completa. | En el 100 % de los cambios de estado probados se registran el estado anterior, el nuevo estado, el autor, la fecha y la hora, incluso al simular una interrupción. | HU-04 |
+| CC-05 | **Conservación de los datos:** la información confirmada no se pierde y no se confirma lo que no se guardó. | Los datos guardados se mantienen al recargar la página; ante una falla simulada, el sistema no muestra un mensaje de éxito. | HU-02, HU-03, HU-08 |
+| CC-06 | **Validación de las entradas:** el sistema no acepta datos incompletos o inválidos. | Los formularios rechazan campos obligatorios vacíos o con solo espacios e indican qué debe corregirse. | HU-02, HU-03, HU-06 |
+| CC-07 | **Privacidad de la información:** los datos sensibles se protegen conforme a la Ley N° 8968. | Ningún registro de errores ni archivo compartido contiene contraseñas o tokens completos, y solo los usuarios autenticados consultan datos de clientes. | HU-01 |
 
 ## Tablero Kanban en Jira
 
