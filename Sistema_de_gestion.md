@@ -156,6 +156,8 @@ Este historial registra las entregas y los cambios importantes del documento. Un
   - [Límite WIP por columna](#límite-wip-por-columna)
   - [Regla para mover una tarjeta a "Hecho"](#regla-para-mover-una-tarjeta-a-hecho)
 
+- [Estrategia de validación](#estrategia-de-validación)
+
 [Semana 8](#semana-8)
 
 - [Matriz de riesgos](#matriz-de-riesgos)
@@ -1503,6 +1505,20 @@ Si la prueba falla, la tarjeta regresa a **En proceso** con un comentario que de
 ### Enlace al tablero de Jira
 
 https://walbyngonzalez-1793296365243.atlassian.net/jira/software/projects/TASK/boards/1/backlog?atlOrigin=eyJpIjoiMGI0MDkwZTg0ZTdkNDg0ZWIyODIxOGI3MmVlN2EyNDUiLCJwIjoiaiJ9
+
+## Estrategia de validación
+
+La estrategia de validación define cómo se comprueba que cada incremento cumple los criterios de aceptación de sus historias de usuario, los [criterios de calidad](#criterios-de-calidad) y la Definición de Terminado antes de entregarse.
+
+| Tipo de validación | Qué se comprueba | Responsable | Cuándo | Evidencia |
+| --- | --- | --- | --- | --- |
+| **Pruebas funcionales** | Que la historia cumple cada uno de sus criterios de aceptación, incluidos los casos de error y las restricciones por rol. | Michelle Álvarez (QA), u otro integrante distinto de quien desarrolló la tarea. | Cuando la tarjeta está en «En pruebas / revisión». | Comentario en la tarjeta con el resultado de cada criterio. |
+| **Pruebas de calidad** | Que se cumplen los criterios de calidad relacionados con la historia (CC-01 a CC-07). | Michelle Álvarez (QA), con apoyo de Julián Pérez en las pruebas de base de datos. | Junto con las pruebas funcionales de cada historia. | Comentario en la tarjeta con el criterio de calidad verificado. |
+| **Pruebas de integración** | Que la funcionalidad nueva, integrada en la rama principal, no afecta a las funcionalidades existentes. | Víctor Díaz y Julián Pérez. | Al integrar cada historia en la rama principal. | Registro de la integración en el repositorio y comentario en la tarjeta. |
+| **Pruebas de usabilidad** | Que los colaboradores pueden registrar, consultar y actualizar solicitudes sin dificultad. | Seidy Alanis, con los colaboradores de la corredora. | En las sesiones de diseño cada dos semanas. | Observaciones registradas y ajustes incorporados al Product Backlog. |
+| **Validación del incremento** | Que el incremento del sprint responde a las necesidades del negocio. | Product Owner, Gerencia y Administradores. | En la Sprint Review de cada sprint. | Acta de la Sprint Review con la aceptación o las observaciones. |
+
+**Un incremento se considera validado cuando:** todas sus historias están en «Hecho», cumplen el 100 % de sus criterios de aceptación y los criterios de calidad relacionados. Además, la Product Owner y la Gerencia lo aceptan en la Sprint Review.
 
 ---
 
