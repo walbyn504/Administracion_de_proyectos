@@ -1263,24 +1263,25 @@ Para esta propuesta se contemplan **cinco sprints: uno de análisis y cuatro de 
 
 ## Cronograma de entregas
 
-El siguiente gráfico burndown muestra únicamente los puntos que se planifica tener pendientes al cierre de cada sprint. La línea amarilla representa la planificación, no el avance real. La línea real se agregará cuando se registren las historias efectivamente terminadas.
+El siguiente gráfico burndown compara los puntos que se planificó tener pendientes al cierre de cada sprint con los puntos pendientes reales. La línea amarilla representa la planificación y la línea azul punteada, el avance real registrado hasta el cierre del Sprint 4. El valor real del Sprint 5 se registrará a su cierre, el 09/12/2026.
 
-![Burndown planificado: puntos pendientes por sprint](Imagenes/burndown-release.svg)
+![Burndown planificado y real: puntos pendientes por sprint](Imagenes/burndown-release.svg)
 
 <table style="width: 100%; border-collapse: collapse; table-layout: fixed;">
   <thead>
     <tr>
-      <th style="width: 65%; padding: 12px 32px 12px 16px; text-align: left;">Momento de revisión</th>
-      <th style="width: 35%; padding: 12px 16px; text-align: center;">Puntos pendientes<br>planificados (SP)</th>
+      <th style="width: 50%; padding: 12px 32px 12px 16px; text-align: left;">Momento de revisión</th>
+      <th style="width: 25%; padding: 12px 16px; text-align: center;">Puntos pendientes<br>planificados (SP)</th>
+      <th style="width: 25%; padding: 12px 16px; text-align: center;">Puntos pendientes<br>reales (SP)</th>
     </tr>
   </thead>
   <tbody>
-    <tr><td style="padding: 12px 32px 12px 16px;">Inicio del proyecto (30/09/2026)</td><td style="padding: 12px 16px; text-align: center;">55</td></tr>
-    <tr><td style="padding: 12px 32px 12px 16px;">Cierre del Sprint 1 (14/10/2026)</td><td style="padding: 12px 16px; text-align: center;">44</td></tr>
-    <tr><td style="padding: 12px 32px 12px 16px;">Cierre del Sprint 2 (28/10/2026)</td><td style="padding: 12px 16px; text-align: center;">31</td></tr>
-    <tr><td style="padding: 12px 32px 12px 16px;">Cierre del Sprint 3 (11/11/2026)</td><td style="padding: 12px 16px; text-align: center;">22</td></tr>
-    <tr><td style="padding: 12px 32px 12px 16px;">Cierre del Sprint 4 (25/11/2026)</td><td style="padding: 12px 16px; text-align: center;">10</td></tr>
-    <tr><td style="padding: 12px 32px 12px 16px;">Cierre del Sprint 5 (09/12/2026)</td><td style="padding: 12px 16px; text-align: center;">0</td></tr>
+    <tr><td style="padding: 12px 32px 12px 16px;">Inicio del proyecto (30/09/2026)</td><td style="padding: 12px 16px; text-align: center;">55</td><td style="padding: 12px 16px; text-align: center;">55</td></tr>
+    <tr><td style="padding: 12px 32px 12px 16px;">Cierre del Sprint 1 (14/10/2026)</td><td style="padding: 12px 16px; text-align: center;">44</td><td style="padding: 12px 16px; text-align: center;">44</td></tr>
+    <tr><td style="padding: 12px 32px 12px 16px;">Cierre del Sprint 2 (28/10/2026)</td><td style="padding: 12px 16px; text-align: center;">31</td><td style="padding: 12px 16px; text-align: center;">31</td></tr>
+    <tr><td style="padding: 12px 32px 12px 16px;">Cierre del Sprint 3 (11/11/2026)</td><td style="padding: 12px 16px; text-align: center;">22</td><td style="padding: 12px 16px; text-align: center;">22</td></tr>
+    <tr><td style="padding: 12px 32px 12px 16px;">Cierre del Sprint 4 (25/11/2026)</td><td style="padding: 12px 16px; text-align: center;">10</td><td style="padding: 12px 16px; text-align: center;">10</td></tr>
+    <tr><td style="padding: 12px 32px 12px 16px;">Cierre del Sprint 5 (09/12/2026)</td><td style="padding: 12px 16px; text-align: center;">0</td><td style="padding: 12px 16px; text-align: center;">En curso</td></tr>
   </tbody>
 </table>
 
@@ -1698,4 +1699,16 @@ El acta de cierre del Sprint 1, con la Sprint Review y la Sprint Retrospective, 
 
 **Revisión propuesta:** 09/12/2026, en la Retrospective del Sprint 5. El equipo revisará la evidencia de cumplimiento y actualizará los acuerdos que lo requieran.
 
-**Confirmaciones y firmas:** pendientes de la votación real. Una vez aprobados los acuerdos, el equipo registrará las confirmaciones de todas las personas que participaron en el mensaje del commit.
+**Resultado del puño de cinco:**
+
+| Acuerdo | Seidy | Walbyn | Víctor | Julián | Michelle | Estado |
+| --- | :---: | :---: | :---: | :---: | :---: | --- |
+| WA-01 | 5 | 4 | 4 | 5 | 4 | Cerrado |
+| WA-02 | 4 | 5 | 4 | 4 | 5 | Cerrado |
+| WA-03 | 5 | 5 | 4 | 4 | 4 | Cerrado |
+| WA-04 | 4 | 4 | 5 | 5 | 4 | Cerrado |
+| WA-05 | 4 | 5 | 4 | 4 | 4 | Cerrado |
+| WA-06 | 5 | 4 | 5 | 4 | 4 | Cerrado |
+| WA-07 | 4 | 4 | 4 | 5 | 5 | Cerrado |
+| WA-08 | 4 | 5 | 4 | 5 | 4 | Cerrado |
+| WA-09 | 5 | 4 | 5 | 4 | 

@@ -1,7 +1,7 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1000" height="510" viewBox="0 0 1000 510">
 <rect width="1000" height="510" fill="white"/>
 <g font-family="Arial, sans-serif" fill="#22275e">
-<text x="500" y="36" text-anchor="middle" font-size="23" font-weight="bold">Burndown planificado — puntos pendientes</text>
+<text x="500" y="36" text-anchor="middle" font-size="23" font-weight="bold">Burndown planificado y real — puntos pendientes</text>
 <text x="500" y="62" text-anchor="middle" font-size="14" fill="#555">Plan de cinco sprints: análisis y desarrollo · 2026</text>
 <line x1="100" y1="365" x2="860" y2="365" stroke="#dce1ed"/>
 <text x="84" y="370" text-anchor="end" font-size="13">0</text>
@@ -43,6 +43,9 @@
 <text x="860" y="411" text-anchor="middle" font-size="12" fill="#666">09/12</text>
 <circle cx="860" cy="365" r="4.5" fill="#ed9c29"/>
 <text x="872" y="353" font-size="13" fill="#a66a12">0</text>
-<line x1="310" y1="449" x2="350" y2="449" stroke="#ed9c29" stroke-width="3"/><text x="365" y="454" font-size="14">Planificado (11, 13, 9, 12 y 10 SP)</text>
+<polyline points="100,90 252,145 404,210 556,255 708,315" fill="none" stroke="#2f5fb3" stroke-width="3" stroke-dasharray="9 6"/>
+<circle cx="100" cy="90" r="3" fill="#2f5fb3"/><circle cx="252" cy="145" r="3" fill="#2f5fb3"/><circle cx="404" cy="210" r="3" fill="#2f5fb3"/><circle cx="556" cy="255" r="3" fill="#2f5fb3"/><circle cx="708" cy="315" r="3" fill="#2f5fb3"/>
+<line x1="170" y1="449" x2="210" y2="449" stroke="#ed9c29" stroke-width="3"/><text x="220" y="454" font-size="14">Planificado (11, 13, 9, 12 y 10 SP)</text>
+<line x1="540" y1="449" x2="580" y2="449" stroke="#2f5fb3" stroke-width="3" stroke-dasharray="9 6"/><text x="590" y="454" font-size="14">Real (hasta el cierre del Sprint 4)</text>
 <text x="500" y="489" text-anchor="middle" font-size="13" fill="#666">Inicio: 55 SP. Sprint 1: se completan 11 SP de análisis y quedan 44 SP de desarrollo.</text>
 </g></svg>
