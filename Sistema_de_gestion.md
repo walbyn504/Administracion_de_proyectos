@@ -1,12 +1,10 @@
 # Sistema de gestión y seguimiento de solicitudes de clientes para una empresa corredora de seguros
 
-**Integrantes del Scrum Team:**
+**Integrantes del Proyecto:**
 
-- Seidy Alanis — Product Owner.
-- Walbyn González — Scrum Master.
-- Víctor Díaz — Developer (frontend y diseño de interfaz).
-- Julián Pérez — Developer (backend).
-- Michelle Álvarez — Developer (QA).
+- Seidy Alanis Balladares.
+- Walbyn González Sequeira.
+
 
 ## Historial de versiones
 
