@@ -40,7 +40,8 @@ Este historial registra las entregas y los cambios importantes del documento. Un
 | 0.24 | 10 | 26/11/2026 | Walbyn González | Restauración de los 17 riesgos en la matriz, su imagen y el plan de mitigación (el Product Backlog conserva solo los nueve de prioridad alta). Responsables de las tareas de los sprints 2 a 5 y dueños de las mitigaciones según la función de cada integrante del equipo. |
 | 0.25 | 10 | 30/11/2026 | Walbyn González | Revisión general de coherencia: ajuste de roles en la Daily, la DoD y el WIP (3 en proceso); incorporación del panel de control y los reportes al alcance y los objetivos; datos semilla para las cuentas iniciales (HU-01); unificación del nombre del Sprint 1; vinculación de RSK-13 con CR-01 y ajuste de CR-02; y separación de decisiones de alcance entre la Product Owner (sprints) y la Gerencia (proyecto). |
 | 0.26 | 10 | 01/12/2026 | Walbyn González | Tras incorporarse nuevos integrantes al equipo de desarrollo y de QA, se encontraron inconsistencias y se realizaron los cambios: se agregan las tareas de QA TSK-04.5 y TSK-05.5 (Michelle Álvarez) a los sprints 4 y 5, y se actualizan los puntos de HU-06 a HU-09 (44 SP en total), los sprints 4 y 5 (12 y 10 SP), las estimaciones, el burndown, el cronograma de entregas y el Product Backlog.|
-
+| 0.27 | 10 | 01/12/2026 | Seidy Alanis | Actualización de estados (Sprints 2 a 4 finalizados y Sprint 5 en proceso; HU-01 a HU-07 terminadas). Plan de mitigación con estrategia de respuesta, plan de contingencia, riesgo residual y adquisiciones críticas (proveedor, tipo de contrato y plan de salida). Incorporación de los criterios de calidad y la estrategia de validación. |
+| 0.28 | 10 | 01/12/2026 | Seidy Alanis | Incorporación de la matriz RACI por roles; confirmación del Encargado de TI; aceptación del incremento por la Product Owner con retroalimentación de la Gerencia; línea real en el burndown y columna de puntos reales en el cronograma; registro del resultado del puño de cinco de los Working Agreements. |
 
 
 ---
@@ -1711,4 +1712,4 @@ El acta de cierre del Sprint 1, con la Sprint Review y la Sprint Retrospective, 
 | WA-06 | 5 | 4 | 5 | 4 | 4 | Cerrado |
 | WA-07 | 4 | 4 | 4 | 5 | 5 | Cerrado |
 | WA-08 | 4 | 5 | 4 | 5 | 4 | Cerrado |
-| WA-09 | 5 | 4 | 5 | 4 | 
+| WA-09 | 5 | 4 | 5 | 4 | _ | Cerrado |
